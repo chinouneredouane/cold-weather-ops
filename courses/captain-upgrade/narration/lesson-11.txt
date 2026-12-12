@@ -1,0 +1,71 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 11: PL 09 — Aircraft Performance
+
+Learning objectives:
+- Use the take-off speeds and the take-off segments.
+- Apply contaminated-runway and reduced-thrust rules.
+- Apply en-route and landing requirements and system failure penalties.
+
+Speeds
+
+Tap a card to turn it over.
+V1 Decision speed The maximum speed to start a rejected take-off, and the minimum speed to continue after an engine failure. V2 Take-off safety speed Reached by 35 ft with one engine inoperative. VMCG / VMCA Minimum control speeds On the ground / in the air with the critical engine inoperative. VEF Engine failure speed The speed at which the critical engine is assumed to fail.
+
+Certified data use 50 % of the headwind and 150 % of the tailwind. The performance-limited take-off mass is the lowest of field length, climb, obstacles, tyre speed and brake energy (OM B section 4).
+
+Take-off segments (twin)
+
+Segment Configuration Minimum gross gradient
+
+1st Gear retracting, take-off flap Positive
+
+2nd Gear up, take-off flap, V2 2.4 %
+
+3rd Level acceleration, flap retraction Level
+
+Final Clean, MCT 1.2 %
+
+The net path (gross − 0.8 % for a twin) must clear every obstacle by 35 ft.
+
+Contaminated runways and reduced thrust
+
+Item Dash 8-Q400 B737-800
+
+Contaminated runway Reduced power prohibited; max 6 cm, 15 mm water equivalent, up to 6,000 ft Fixed derate allowed; assumed temperature not allowed; not recommended above 13 mm slush/water or 102 mm dry snow
+
+Cancel reduced thrust when the runway is contaminated (Q400), windshear is suspected, anti-skid is inoperative where required, or any doubt exists. Full thrust after V1 is always permitted.
+
+En route and landing
+
+Engine failure in cruise: the net driftdown path clears obstacles by 1,000 ft level and 2,000 ft descending. Know the critical point of the route.
+
+Approach climb (OEI, 2.1 % gross) and landing climb (3.2 % gross) limit the landing mass at hot and high aerodromes.
+
+Landing distance factored at dispatch (dry: 60 % of LDA; wet +15 %; turboprop factor in OM A §8.1.2.7).
+
+Reassess the landing distance before 1,000 ft above aerodrome elevation; if the data do not show a safe landing, do not continue below 1,000 ft (OM A §8.1.2.11). Report braking action when worse than reported.
+
+System failures
+
+Anti-skid inoperative, spoilers, speed brakes or flaps change take-off and landing distances: always use the OM B and MEL data. On hot days in the south the climb limit often decides the payload.
+
+Your turn
+
+Choose the captain's decision for each situation.
+Q400, runway with 4 mm of slush, crew planned reduced power.
+Reduced thrust OK Full / rated thrust
+Full / rated thrust — Reduced power is prohibited on a contaminated runway on the Q400: full power.
+
+Windshear reported on departure, B737-800, assumed temperature planned.
+Reduced thrust OK Full / rated thrust
+Full / rated thrust — Cancel reduced thrust when windshear is suspected.
+
+Dry runway, no threats, performance margin available.
+Reduced thrust OK Full / rated thrust
+Reduced thrust OK — Reduced thrust is allowed and saves engine life.
+
+Key takeaways:
+- V1: before it you may stop; after it you go.
+- Net path clears obstacles by 35 ft; the 2nd segment often limits.
+- No reduced power on a contaminated runway (Q400).
+- Reassess landing distance before 1,000 ft.

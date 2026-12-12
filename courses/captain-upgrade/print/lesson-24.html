@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Lesson 24: What Changes in Command: Ground Operations, MEL and Fleet Differences — Captain Upgrade — Command Course</title>
+<style>
+@page{size:A4;margin:18mm 16mm 20mm}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#24342b;font-size:10.5pt;line-height:1.5;margin:0}
+h1,h2,h3{color:#14231b;line-height:1.25;break-after:avoid}
+h1{font-size:21pt;margin:0 0 6pt}h2{font-size:14pt;margin:16pt 0 6pt}h3{font-size:12pt;margin:12pt 0 4pt}
+p{margin:0 0 7pt}ul,ol{margin:0 0 8pt;padding-left:16pt}li{margin:2pt 0}
+a{color:#125a2b;text-decoration:none}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f9f5;border:1px solid #dbe5df;padding:0 3pt;border-radius:3pt}
+.cover{height:257mm;display:flex;flex-direction:column;justify-content:center;break-after:page;
+  background:linear-gradient(120deg,#0c3d1e,#125a2b 55%,#2a8a50);color:#fff;padding:22mm;border-radius:4mm;margin:0}
+.cover h1{color:#fff;font-size:34pt}.cover .k{letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#bfe3cb;font-size:10pt}
+.cover p{color:#e3f1e8;font-size:13pt}.cover .logo{background:#fff;padding:5mm 7mm;border-radius:3mm;display:inline-block;margin-bottom:14mm}
+.cover .logo img{height:16mm}.cover .meta{margin-top:12mm;font-size:10.5pt;color:#d3ebdb}
+.toc{break-after:page}.toc h2{margin-top:0}.toc ol{list-style:none;padding:0}
+.toc li{display:flex;gap:8pt;padding:3pt 0;border-bottom:1px dotted #c9d8cf}.toc .n{width:22pt;font-weight:700;color:#5b6b62}
+.toc .mod{margin-top:9pt;font-weight:800;color:#125a2b;border:0;text-transform:uppercase;font-size:9pt;letter-spacing:.06em}
+.lesson{break-before:page}
+.lesson-head{background:linear-gradient(120deg,#0c3d1e,#1d7a3e);color:#fff;border-radius:3mm;padding:9pt 13pt;margin-bottom:10pt}
+.lesson-head h1{color:#fff;font-size:17pt;margin:2pt 0}.lesson-head .k{font-size:8.5pt;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#c7e8d2}
+.lesson-head .m{font-size:9pt;color:#dbefe2}
+.objectives{background:#f3f9f5;border:1px solid #dbe5df;border-radius:2mm;padding:7pt 11pt;margin:0 0 10pt}
+.objectives h2,.takeaways h2,.kc h2{font-size:9.5pt;text-transform:uppercase;letter-spacing:.06em;margin:0 0 3pt;color:#125a2b}
+.lesson-figure{margin:0 0 10pt;break-inside:avoid}.lesson-figure img{width:100%;max-height:85mm;object-fit:contain;border:1px solid #dbe5df;border-radius:2mm;background:#f3f9f5}
+figure{margin:9pt 0;break-inside:avoid}figure svg{width:100%;height:auto}figcaption{font-size:8.5pt;color:#5b6b62;margin-top:3pt}
+.diagram{border:1px solid #dbe5df;border-radius:2mm;padding:5pt}
+.table-wrap{margin:8pt 0;border:1px solid #dbe5df;border-radius:2mm;overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:9pt}th,td{text-align:left;vertical-align:top;padding:4pt 6pt;border-bottom:1px solid #dbe5df}
+th{background:#f3f9f5}tr{break-inside:avoid}td.code{font-weight:800;font-size:12pt;text-align:center;width:34pt}
+.callout{border-left:3pt solid #1d7a3e;background:#f3f9f5;padding:6pt 10pt;margin:8pt 0;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.callout .label{display:block;font-size:8.5pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#125a2b}
+.callout.warn{border-color:#c8102e;background:#fdecef}.callout.warn .label{color:#c8102e}
+.callout.caution{border-color:#d08a00;background:#fff5e0}.callout.caution .label{color:#9a6200}
+.callout.info{border-color:#1f5f99;background:#e9f2fb}.callout.info .label{color:#1f5f99}
+.callout > :last-child{margin-bottom:0}
+.steps{list-style:none;padding:0;counter-reset:s}.steps>li{counter-increment:s;position:relative;padding-left:20pt;margin:4pt 0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:14pt;height:14pt;border-radius:50%;background:#1d7a3e;color:#fff;font-weight:800;font-size:8pt;display:flex;align-items:center;justify-content:center}
+.dialog{border:1px solid #dbe5df;border-radius:2mm;padding:4pt 10pt;margin:8pt 0;break-inside:avoid}.dialog p{margin:4pt 0}.dialog b{color:#125a2b}
+.muted{color:#5b6b62}
+.takeaways{background:#0c3d1e;color:#e8f5ec;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}.takeaways h2{color:#fff}
+.kc{border:1.5pt dashed #b9d7c3;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}
+.kc .q{font-weight:700;margin:2pt 0 4pt}.kc ol{list-style:upper-alpha}.kc .a{font-size:9pt;margin-top:4pt;color:#125a2b}
+.disclaimer{font-size:8.5pt;color:#5b6b62;border-top:1px solid #dbe5df;padding-top:6pt;margin-top:14pt}
+.tem-sort{margin:8px 0}.tem-item{border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;margin:4px 0;break-inside:avoid}.tem-q{margin:0;font-weight:700}.tem-btns,.tem-score{display:none}.tem-why{display:block!important;margin:2px 0 0}
+.flipcards{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}
+.flipcard{display:block;border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;background:#fff;text-align:left;font:inherit;break-inside:avoid}
+.flipcard .fc-front{display:block;font-weight:700;color:#1d7a3e}.flipcard .fc-front small{font-weight:400;color:#555;margin-left:6px}
+.flipcard .fc-back{display:block;font-size:.95em}.flip-hint{display:none}
+</style></head><body>
+<section class="lesson" style="break-before:auto" id="lesson-24">
+  <div class="lesson-head"><div class="k">Module 7 · Being in Command</div>
+    <h1>Lesson 24: What Changes in Command: Ground Operations, MEL and Fleet Differences</h1><div class="m">Lesson 24 of 25 · about 12 min</div></div>
+  <div class="objectives"><h2>Learning objectives</h2><ul><li>Take responsibility for pushback, taxi, de-icing and delays.</li><li>Accept an aircraft with MEL items.</li><li>Know the Q400 and B737-800 differences that matter to a captain.</li></ul></div>
+  <figure class="lesson-figure"><img src="../media/images/lesson-24.jpg" alt="The captain&#x27;s load sheet check"><figcaption>The captain&#x27;s load sheet check</figcaption></figure>
+  
+<h2>Situations that change when you are in command</h2>
+<ul><li><strong>Pushback and start:</strong> from the moment the aircraft is ready to move, the captain is responsible (OM A §1.4.2). Clear signal from the ground crew: doors closed, checks complete, area clear (SOP §2.6–2.9).</li>
+<li><strong>Taxi and runway incursion:</strong> airport diagram, brief the taxi route, write complex clearances, never stop on a runway, clear the approach path visually before lining up, query ATC if take-off clearance is late (SOP §1.34).</li>
+<li><strong>Engine care:</strong> battery cart or APU, taxi on both engines, cabin bleed off for take-off, reverse only when needed, cool the engines before shutdown (SOP §2.29). Use reverse as required when stopping distance is critical (SOP §3.22).</li>
+<li><strong>De-icing:</strong> clean aircraft concept, holdover times, post-treatment check by a qualified person (OM A §8.2.3).</li>
+<li><strong>Delays:</strong> technical — decide with maintenance control, record in the ATL; ATC — check fuel and duty time; passengers — inform early and honestly; use the company delay codes (OM A §2.8).</li></ul>
+<figure class="lesson-figure"><img src="../media/images/loadsheet.jpg" alt="Before you accept the aircraft: every figure checked, then sign." loading="lazy"><figcaption>Before you accept the aircraft: every figure checked, then sign. <span class="muted">Source: Command Upgrade Training Briefing PL 01–PL 20.</span></figcaption></figure>
+<h2>The MEL (MEL §II–V, OM A §8.6)</h2>
+<p>The MEL does not relieve the commander of deciding that the aircraft is fit. The PIC may require more equipment than the MEL minimum when essential for safety. (O) = operating procedure, (M) = maintenance procedure; repair categories A to D set the repair interval. With several items inoperative, check for interactions and the added workload.</p>
+<h2>Fleet notes: runway limits</h2>
+<table><thead><tr><th>Item</th><th>Dash 8-Q400</th><th>B737-800</th></tr></thead><tbody>
+<tr><td>Max crosswind</td><td>32 kt dry or wet; 14 kt standing water, slush, loose snow; 20 kt compacted snow</td><td>33 kt demonstrated dry; 25 kt wet good braking; lower for medium/poor</td></tr>
+<tr><td>Max tailwind</td><td>10 kt (5 kt steep approach)</td><td>10 kt</td></tr>
+<tr><td>Contaminated take-off</td><td>Reduced power prohibited; 6 cm; 15 mm; 6,000 ft</td><td>Fixed derate allowed; assumed temperature not allowed</td></tr>
+</tbody></table>
+<h2>Fleet notes: operations</h2>
+<table><thead><tr><th>Item</th><th>Dash 8-Q400</th><th>B737-800</th></tr></thead><tbody>
+<tr><td>Low visibility</td><td>CAT I only; LVP not applicable</td><td>CAT II; CAT IIIA runways in OM C; OM D course</td></tr>
+<tr><td>Max altitude</td><td>27,000 ft with drop-out system; 25,000 ft without</td><td>41,000 ft; VMO 340 kt / MMO 0.82</td></tr>
+<tr><td>RTO 80 kt–V1</td><td>Fire, engine failure, predictive windshear, aircraft unsafe</td><td>Major malfunctions: engine failure or fire, fire warning, windshear warning, runway incursion, safety</td></tr>
+<tr><td>Stabilised approach</td><td colspan="2">1,000 ft AFE IMC; 500 ft AFE VMC (SOP Q400 §2.19; SOP 737 §2.21)</td></tr>
+<tr><td>Pilot incapacitation</td><td>SOP §3.18.1</td><td>SOP §3.56</td></tr>
+</tbody></table>
+<p>Always brief the criteria and limits for the aircraft you are flying, and report any difference you find to the training department.</p>
+<h2>Your turn</h2>
+<p class="flip-hint">What would you do as captain? Think, then tap the card to see the answer.</p><div class="flipcards quiz"><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">Two MEL items<small>You accept an aircraft with one pack and the APU inoperative for a hot-day sector to the south.</small></span><span class="fc-face fc-back">Check each MEL item, their interaction (cooling, start, bleed) and the added workload. You may refuse or require more equipment if essential for safety.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">Late take-off clearance<small>Lined up, you have waited two minutes without a take-off clearance.</small></span><span class="fc-face fc-back">Query ATC (SOP §1.34): a late clearance may hide a runway incursion or a forgotten aircraft.</span></span></button></div>
+  <div class="takeaways"><h2>Key takeaways</h2><ul><li>Pushback, taxi and de-icing are now your responsibility.</li><li>The MEL does not decide for you: the PIC may require more.</li><li>Know the fleet differences; brief the aircraft you fly.</li><li>Manage delays with fuel and duty time in mind.</li></ul></div>
+  <div class="kc"><h2>Knowledge check</h2><p class="q">The MEL item allows dispatch, but you judge the equipment essential for today&#x27;s flight. You may:</p>
+    <ol><li>Not refuse — the MEL decides</li><li>Require the equipment; the PIC may require more than the MEL minimum</li><li>Only refuse with company approval</li><li>Only refuse for (M) items</li></ol>
+    <p class="a"><b>Answer: B.</b> MEL §II.</p></div>
+</section><p class="disclaimer">Training material only. It does not replace the Aircraft Flight Manual, FCOM, QRH, MEL or the Domestic Airlines Operations Manual, which always take precedence.</p></body></html>

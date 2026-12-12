@@ -1,0 +1,68 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 1: The Command Course (OM D §2.2)
+
+Learning objectives:
+- Describe the steps of the command course from selection to release.
+- State the entry conditions for each fleet.
+- Explain how the evaluation, the line training and the line release check are conducted.
+
+Why a command course?
+
+The command course turns an experienced first officer into a captain: a pilot who holds the leadership, the knowledge and the decision-making capacity to carry the final legal responsibility for the flight. Handling skill is assumed; the course develops command judgement .
+
+Most pilots who struggle as captain do so because their knowledge of the rules is incomplete or not applied — not because they lack handling skill. You are expected to know where each rule is written, and to apply it.
+
+OM D §2.2 (Specific training for captains) defines the course. It is for company first officers going to their first command on a type they already hold. Officers with command experience on another multi-pilot aircraft follow a shorter version.
+
+Selection
+
+Step What happens OM D
+
+Selection file After a call for candidates from the Flight Operations Director: request for admission, logbook pages, pilot-in-line theory certificate. §2.2.2
+
+Preliminary screening Within 10 days after the call closes, the RDFE and the college of instructors list the eligible candidates, ranked by professional seniority. §2.2.2.1
+
+Evaluation course Ground evaluation (2 h written test, 1 h interview) and a flight evaluation of at least 6 sectors with 3 different TRIs . §2.2.1.3, §2.2.2.2
+
+Final screening Flight Operations Director and RDFE decide: both evaluations satisfactory, at least 4 of 5 opinions satisfactory; ranking by merit. §2.2.3
+
+Entry conditions (OM D §2.2.1.2, §2.2.2.1)
+
+Condition Requirement
+
+Dash 8-Q200 2,500 h total, of which 2,000 h on multi-pilot aircraft
+
+Dash 8-Q400 3,000 h total, of which 2,500 h on multi-pilot aircraft
+
+B737-800 4,000 h total, of which 3,500 h on multi-pilot aircraft
+
+Age Below 56 years at screening
+
+Theory Pilot-in-line theory course certificate
+
+Record No unsatisfactory check in the last 2 years; no second-degree company or ANAC sanction in the last 2 years; no negative opinion in the last four ECP summary sheets
+
+A candidate who fails the evaluation course cannot apply again for two years. A candidate who is not selected keeps the evaluation valid for 12 months. A candidate who fails more than once during the command course can no longer claim a command course (OM D §2.2.3).
+
+Training phases
+
+Phase 1 — ground: company policy and the captain's role (one day), systems, normal, abnormal and emergency procedures, mass and balance, MEL/CDL, performance, safety and rescue, CRM/TEM (§2.2.4).
+
+Phase 2 — simulator and aircraft: left-seat familiarisation; 4 fixed-base sessions of 4 h (one is a check) and 9 full flight simulator sessions of 4 h; a 4 h check by an ANAC-designated TRE; one non-commercial off-line flight and an off-line check (§2.2.4.2, §2.2.4.3).
+
+Phase 3 — line training under an approved TRI. First command: three phases of at least 15 h / 8 sectors each, ideally with different instructors — 45 h / 24 sectors in total (§2.2.4.4.1).
+
+Release as captain
+
+The line release check (CEL) is flown over two sectors — one as PF, one as PM — observed by a TRE. It decides the release as captain (§2.2.4.4.2). A CRM/TEM verification follows: two sectors with a first officer, observed by a TRI/TRE. It is a verification, not a check: it does not remove the qualification given at the CEL (§2.2.4.4.2.5).
+
+During line training you keep a progress booklet : flights, briefings prepared, exercises and approaches flown (OM D §2.2.5). A weak area found early is corrected early.
+
+Tap a card to turn it over.
+RDFE Training The head of flight crew training: runs the screening with the college of instructors and takes part in the final decision. TRI Type rating instructor Conducts the flight evaluation sectors and the line training; receives and signs the 20 practical briefings. TRE Type rating examiner Conducts the simulator check and the line release check (CEL); designated by the ANAC for the 4 h check. CEL Line release check Two sectors (PF and PM) observed by a TRE. The examiner observes, takes no part in decisions and does not degrade the aircraft state.
+
+Key takeaways:
+- The course develops command judgement; handling is assumed.
+- Selection: file, screening, evaluation (6 sectors, 3 TRIs), final screening.
+- First command line training: 45 h / 24 sectors in three phases.
+- The CEL decides the release; the CRM/TEM verification follows.

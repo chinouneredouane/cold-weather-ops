@@ -1,0 +1,66 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 3: Company Manuals, Documentation and Reports
+
+Learning objectives:
+- Find any rule quickly in OM A, OM B, OM C, OM D, SOP, MEL and QRH.
+- Check the flight documents before you sign.
+- Make the reports that belong to the captain.
+
+Know where each rule is written
+
+A captain does not need to remember every figure, but must know where each rule is written and find it fast, under pressure.
+
+Manual Where to look Why it matters
+
+OM A (general) 1 organisation and captain duties, 2 supervision and documents, 4 crew composition, 5 qualification, 6 health, 7 flight time, 8 operating procedures, 9 dangerous goods, 10 security, 11 accidents and incidents, 12 rules of the air, 14 SMS Responsibilities, preparation, fuel, alternates, minima, de-icing, oxygen, reporting — the backbone of the course.
+
+OM B (aircraft) 1 limitations, 4 performance, 5 flight planning, 6 weight and balance, 7 loading, 9 MEL, 10 emergency equipment and oxygen, 11 evacuation Limits, performance data, aircraft documents.
+
+SOP 1 captain responsibility, chain of command, CRM, standard calls, stabilised approach; 2 normal; 3 non-normal; 4 evacuation commands How your crew operates every day.
+
+OM C (routes and aerodromes) 1 minimum altitudes, 2 operating minima, 6 communication failure, 11 aerodrome categories, 12 special limitations, 13 route network Which airports you may use, with what minima and what training.
+
+OM D (training) 2.1 common courses, 2.2 command course, 2.4 recurrent What you are taught and how you are checked.
+
+MEL / CDL; QRH MEL §II use, §IV procedures, §V repair intervals; QRH non-normal checklists Dispatch decisions; immediate actions.
+
+Four families of documents
+
+Four families of documents: company (OM A–D, Safety and Rescue Manual, crew statutes), official (Civil Aviation Code, air regulations, AIP), aircraft (AFM, MEL, limitation data) and crew (Jeppesen charts, checklists, QRH).
+
+Captain's warning: before every study session and every flight, check that the documents are current. An out-of-date page is a hidden threat.
+
+The flight documents
+
+Document What the captain checks
+
+Flight file OFP, ATC flight plan, TAF/METAR, weight and balance, NOTAMs, take-off and landing card (OM A §2.3.1, §2.6.1, §8.1.10). You sign the OFP at release.
+
+Technical log (ATL / ACL / HIL) Every defect recorded and handled per the MEL/CDL; open HIL items mentioned at the take-off briefing (OM A §8.1.9, SOP §2.3).
+
+Load sheet Load correct and correctly distributed; last-minute changes within the OM A §8.1.6 tolerance (OM A §1.4.3).
+
+NOTOC Dangerous goods or special loads: check before departure and keep on board.
+
+Customs and immigration International flights: police, customs and immigration available at the time of use (OM A §8.1.2).
+
+Reports
+
+Post-flight reports: technical report and captain's report — report anything that affected the flight (OM A §2.3.2).
+
+Occurrence reporting through the company system (OM A sections 11 and 14). After an accident or serious incident, report to the Minister of Transport and the operator within the legal delay, and protect the flight recorders.
+
+Births and deaths on board are recorded by the captain (OM A §1.4.2).
+
+Air proximity (Airprox): report by radio at once, then confirm in writing.
+
+Lightning or bird strike: report to ATC and in the technical log; maintenance inspection before the next flight.
+
+Tap a card to turn it over.
+HIL Hold item list The list of deferred defects in the technical log. Brief the open items at the take-off briefing. NOTOC Notification to captain Dangerous goods and special loads: class, UN number, quantity and hold position. Kept on board. LMC Last-minute change A change to passengers or hold load after the load sheet; above the OM A tolerance, a new load sheet is required. OFP Operational flight plan The computerised flight plan: route, levels, fuel, times. Signed by the captain and used for fuel monitoring.
+
+Key takeaways:
+- OM A policy, OM B aircraft, OM C aerodromes, OM D training, SOP daily operation.
+- Check revision status before you study and before you fly.
+- Never sign a figure you have not checked.
+- Report: technical, captain, occurrence, Airprox.

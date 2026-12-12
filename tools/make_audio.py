@@ -37,6 +37,15 @@ def load_course(name):
 
 # Spoken forms for abbreviations and symbols (applied in order).
 SPOKEN = [
+    # captain upgrade course
+    (r"§\s?", "section "), (r"\bPL (\d{2})\b", lambda m: "P L " + str(int(m.group(1)))), (r"\bCDB\b", "C D B"), (r"\bRDFE\b", "R D F E"),
+    (r"\bTRE\b", "T R E"), (r"\bTRI\b", "T R I"), (r"\bCEL\b", "C E L"), (r"\bECP\b", "E C P"), (r"\bHIL\b", "H I L"), (r"\bATL\b", "A T L"),
+    (r"\bACL\b", "A C L"), (r"\bOFP\b", "O F P"), (r"\bLMC\b", "L M C"), (r"\bCCO\b", "C C O"), (r"\bNITS\b", "nits"), (r"\bPNC\b", "P N C"),
+    (r"\bETP\b", "E T P"), (r"\bPNR\b", "P N R"), (r"\bVMD\b", "V M D"), (r"\bVFE\b", "V F E"), (r"\bVLE\b", "V L E"), (r"\bWOW\b", "weight on wheels"),
+    (r"\bPBE\b", "P B E"), (r"\bELT\b", "E L T"), (r"\bMZFM\b", "M Z F M"), (r"\bMTOM\b", "M T O M"), (r"\bMLM\b", "M L M"), (r"\bZFM\b", "Z F M"),
+    (r"\bTOM\b", "T O M"), (r"\bDOM\b", "D O M"), (r"\bAFE\b", "A F E"), (r"\bPIC\b", "P I C"), (r"\bRPL\b", "R P L"), (r"\bSMS\b", "S M S"),
+    (r"\bCCTV\b", "C C T V"), (r"\bVAT\b", "V A T"), (r"\bMAPt\b", "missed approach point"), (r"\bOEI\b", "one engine inoperative"),
+    (r"\bN-1\b", "N minus 1"), (r"\bUN number\b", "U N number"), (r"\b(\d+) ?h / (\d+) sectors\b", r"\1 hours, \2 sectors"),
     # GRF course
     (r"\b(EU|UE|\(EU\)|\(UE\)) ?(?:n ?° ?)?(\d{3,4}) ?/ ?(\d{4})", r"\1 regulation \2 of \3"), (r"\s<\s*", " below "), (r"\s>\s*", " above "), (r"≥", "at least "),
     (r"ADR\.OPS\.([AB])\.0?(\d+)(\([a-z]\))?", lambda m: "A D R ops " + m.group(1) + " " + m.group(2)), (r"ADR\.OR\.D\.0?(\d+)", r"A D R O R D \1"),

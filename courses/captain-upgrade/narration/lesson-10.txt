@@ -1,0 +1,46 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 10: PL 07 — Aerotechnics
+
+Learning objectives:
+- Explain load factor and the flight envelope.
+- Use the polar curve and the thrust/drag diagram.
+- Choose a cruise regime; recognise buffet and Mach limits.
+
+Load factor and design speeds
+
+The load factor n is lift divided by weight. In a level turn n = 1 / cos(bank): 1.15 at 30°, 1.41 at 45°, 2 at 60° . The stall speed increases with √n: at 45° bank it is about 19 % higher.
+
+Tap a card to turn it over.
+VA Manoeuvring speed Full control deflection without exceeding structural limits — one axis at a time. VB / VRA Turbulence speed Protects against stall and structural overload in gusts. Fly it in severe turbulence. VMO / MMO Maximum operating Maximum operating speed / Mach. B737-800: 340 kt / M 0.82. VD / MD Design dive speed Demonstrated in certification — never used in service.
+
+Flight envelope
+
+Transport aircraft are certified for +2.5 g / −1 g flaps up. The gust envelope adds the loads from vertical gusts: the faster the aircraft, the higher the load from the same gust. In severe turbulence fly the turbulence speed — not a high one and not a low one.
+
+Polar curve
+
+Max L/D: minimum drag speed VMD — best glide, jet maximum endurance, basis of the driftdown speed.
+
+Minimum power: maximum endurance for a propeller aircraft (below VMD).
+
+Tangent from the origin: best range (about 1.32 × VMD for jets).
+
+Thrust and drag
+
+Drag is U-shaped: induced drag dominates at low speed, parasite drag at high speed. The excess thrust gives the climb gradient; more mass or altitude reduces it. Below VMD the aircraft is on the back of the drag curve: a speed loss increases drag and the speed keeps decreasing — critical close to the ground with an engine failure.
+
+Cruise and ceilings
+
+MRC (fuel critical), LRC (about 1 % less range for a few % more speed), economy / cost index (normal B737-800 operation), maximum endurance (holding).
+
+Aerodynamic ceiling (coffin corner), propulsive ceiling (no climb left), optimum altitude (rises as fuel burns). Keep the buffet margin, usually 1.3 g.
+
+Gradients and Mach
+
+Air gradient ≈ (thrust − drag) / weight; ground gradient changes with the wind. Thrust used to accelerate cannot be used to climb — which is why the third take-off segment is flown level. Above MMO: Mach buffet and Mach tuck on swept wings.
+
+Key takeaways:
+- n = 1/cos(bank); stall speed rises with √n.
+- Severe turbulence: turbulence speed.
+- Below VMD speed is unstable: hold the target.
+- Accelerating costs gradient; keep the buffet margin.

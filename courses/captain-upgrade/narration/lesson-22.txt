@@ -1,0 +1,48 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 22: PL 20 — Special Flights, Dangerous Goods and Security
+
+Learning objectives:
+- Prepare VIP and special flights.
+- Check dangerous goods documents and the NOTOC.
+- Apply security rules and the unlawful interference priorities.
+
+Special flights
+
+Flights where the passengers or freight need specific handling or regulations: VIP, dangerous goods, medical, or particular security measures. Same safety rules, extra preparation: aircraft and crew selected and briefed early, flight plan and notifications, protocol times. Armed persons only as authorised (OM A sections 9 and 10); the captain is informed of armed persons and their seats.
+
+Dangerous goods (OM A section 9)
+
+Classes
+
+1 Explosives 2 Gases 3 Flammable liquids
+
+4 Flammable solids 5 Oxidisers, organic peroxides 6 Toxic and infectious
+
+7 Radioactive 8 Corrosives 9 Miscellaneous (lithium batteries, dry ice)
+
+The captain receives the NOTOC — class, UN number, quantity, hold position — before departure and keeps a copy on board. Reject any damaged or leaking package. In an in-flight incident: apply the drill, inform ATC of the goods carried, report after landing.
+
+Aviation security (OM A section 10)
+
+Flight deck door closed during boarding, locked from main door closure until arrival; opened in flight only for authorised persons, identified with the CCTV (OM A §10.1.3.1.1).
+
+Each flying day the captain gives a cockpit security password and an unlawful interference password (SOP §2.2).
+
+Bomb threat: pre-flight security check of cabin, flight deck and external areas; report any unidentified object or untagged bag before boarding; do not touch it; follow the company security programme.
+
+Control access on board and check the authorisation of everyone working on the aircraft.
+
+Unlawful interference
+
+Keep the flight deck door locked — never open it under threat . Inform ATC discreetly: squawk 7500. Land as soon as possible at a suitable aerodrome if safety requires; follow ATC and State instructions; apply company instructions with the cabin crew; report in full afterwards.
+
+Your turn
+
+What would you do as captain? Think, then tap the card to see the answer.
+Suspect bag Before boarding, the cabin crew find an untagged bag under a seat. Do not touch it. Report it, stop boarding and follow the company security programme with the airport authorities. Damaged package A dangerous goods package listed on the NOTOC is leaking in the hold before loading. Reject it. Damaged or leaking packages are never loaded.
+
+Key takeaways:
+- Special flights: same safety rules, extra preparation.
+- NOTOC: class, UN number, quantity, position — kept on board.
+- Door locked from door closure to arrival.
+- 7500; never open the door under threat.

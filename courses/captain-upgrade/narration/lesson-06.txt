@@ -1,0 +1,72 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 6: PL 02 — Fuel Management
+
+Learning objectives:
+- Calculate the minimum block fuel and its components.
+- Monitor fuel in flight and detect a leak.
+- Use MINIMUM FUEL and MAYDAY FUEL correctly.
+
+The captain decides — never below the minimum
+
+The aircraft must carry enough usable fuel to complete the flight safely, with reserves for the unexpected (OM A §8.1.5). Too little fuel is dangerous; too much costs money, adds mass and reduces performance margins.
+
+Minimum fuel
+
+Minimum fuel = taxi + trip + contingency + destination alternate + final reserve , plus additional fuel when required.
+
+Final reserve: 30 min holding at 1,500 ft above the aerodrome (turbine aircraft). It must remain on landing.
+
+Additional fuel: when the minimum does not cover an engine or pressurisation failure at the most critical point, or other requirements.
+
+Discretionary fuel: the captain's decision, never below the minimum (OM A §8.1.5.2.4). In-flight re-clearance is not used by the company.
+
+Isolated aerodrome: two hours of cruise fuel replace the alternate fuel when no alternate exists (OM A §8.1.2.7).
+
+Critical scenarios
+
+Scenario Captain's check
+
+Engine failure (N-1) Lower level, longer time: fuel from the critical point to an en-route alternate.
+
+Depressurisation Descent to 10,000 ft or MSA, fuel flow rises sharply: fuel at low level to the nearest suitable aerodrome.
+
+Weather Holding, re-routing, approach delays, icing: discretionary fuel and choice of alternates.
+
+Extra fuel and the transport coefficient
+
+Express extra fuel in minutes , not kilograms: "10 minutes of holding" is easy to brief and to compare with delay information. Fuel carried but not needed burns part of itself: tankering is worth it only when the price difference is larger than the extra burn (OFP or tankering tables).
+
+In-flight monitoring
+
+Check fuel at every waypoint and at least every 30 minutes, record it on the OFP and compare with the plan (SOP §1.20). Check fuel used + fuel on board against the departure figure to detect a leak. If the estimated fuel at destination falls below alternate fuel plus final reserve, assess the traffic and conditions and decide to continue or divert so as to land with at least final reserve; ask ATC for delay information (OM A §8.3.7.3).
+
+Call (OM A §8.3.7.5) When
+
+"MINIMUM FUEL" Committed to land at an aerodrome, and any change to the clearance could mean landing below final reserve.
+
+"MAYDAY MAYDAY MAYDAY FUEL" Calculated usable fuel on landing will be below final reserve.
+
+Refuelling and documents
+
+Jet A-1 is the standard fuel; mixing approved grades within the AFM limits. Refuelling with passengers on board, embarking or disembarking only with the OM A safety measures: cabin crew at stations, exits clear, communication with the refuelling crew, no smoking. Check that the uplift in litres matches the change in kilograms (density).
+
+Your turn
+
+Choose the captain's decision for each situation.
+Committed to destination; one more delay vector would make you land below final reserve.
+MINIMUM FUEL MAYDAY FUEL Fuel leak
+MINIMUM FUEL — Declare MINIMUM FUEL: it is not an emergency, it warns ATC.
+
+Calculated fuel at landing is now below final reserve.
+MINIMUM FUEL MAYDAY FUEL Fuel leak
+MAYDAY FUEL — MAYDAY MAYDAY MAYDAY FUEL.
+
+Fuel used + FOB is 300 kg less than the departure fuel.
+MINIMUM FUEL MAYDAY FUEL Fuel leak
+Fuel leak — Suspected leak: apply the QRH fuel leak procedure and land at a suitable aerodrome.
+
+Key takeaways:
+- Taxi + trip + contingency + alternate + final reserve (+ additional).
+- Extra fuel in minutes.
+- Fuel every 30 min; fuel used + FOB to detect a leak.
+- MINIMUM FUEL early; MAYDAY FUEL when below final reserve.

@@ -1,0 +1,42 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 21: PL 19 — Safety and Rescue Equipment
+
+Learning objectives:
+- State the equipment required for high-altitude, overwater and desert flights.
+- Locate and use the emergency equipment.
+- Coordinate special procedures with the cabin crew.
+
+Regulations and provisioning
+
+Flight environment Additional equipment
+
+High altitude Crew and passenger oxygen as OM A §8.8; PBE for crew.
+
+Overwater Life jackets for all; life rafts beyond the regulatory distance from land; survival ELT.
+
+Desert Survival equipment for the area (water, signalling, first aid); ELT.
+
+Doors, exits and equipment
+
+Know the classification of every door and exit, normal and emergency operation, emergency lighting and floor path marking, and the procedure when an exit is unavailable (MEL seat restrictions). OM B section 10 gives the locations on the Q400.
+
+Tap a card to turn it over.
+Oxygen Quick-donning crew masks (100 % and emergency pressure), passenger masks, portable bottles. Check crew pressure at every preflight. Fire extinguishers Halon for cabin, electrical and fuel fires; water for paper and fabric. Know the location of each one. ELT 121.5 / 406 MHz Automatic on impact (fixed) and portable survival units. Doctor's kit Used by a qualified person, with the captain's approval and a report.
+
+Coordination
+
+Before flight: equipment checks by flight and cabin crew, briefing on special items. In flight: cabin contact every 30 minutes (15 at night).
+
+Refuelling with passengers on board: cabin crew at doors, exits clear, signs on, communication with the refueller, ready to evacuate.
+
+Pilot incapacitation: take control, call the cabin crew to secure the pilot, declare an emergency, land at the nearest suitable aerodrome (SOP §3.18).
+
+Unexpected mask drop: check the cabin altitude; if normal, reassure passengers and inform maintenance.
+
+Stretcher passenger: seat removal, position, medical escort, oxygen and the captain's acceptance.
+
+Key takeaways:
+- Know the equipment for altitude, sea and desert.
+- Know every item location from the arming plan.
+- Check crew oxygen at every preflight.
+- Coordinate with standard words and NITS.

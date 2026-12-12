@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Lesson 02: Authority and Responsibility of the Captain — Captain Upgrade — Command Course</title>
+<style>
+@page{size:A4;margin:18mm 16mm 20mm}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#24342b;font-size:10.5pt;line-height:1.5;margin:0}
+h1,h2,h3{color:#14231b;line-height:1.25;break-after:avoid}
+h1{font-size:21pt;margin:0 0 6pt}h2{font-size:14pt;margin:16pt 0 6pt}h3{font-size:12pt;margin:12pt 0 4pt}
+p{margin:0 0 7pt}ul,ol{margin:0 0 8pt;padding-left:16pt}li{margin:2pt 0}
+a{color:#125a2b;text-decoration:none}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f9f5;border:1px solid #dbe5df;padding:0 3pt;border-radius:3pt}
+.cover{height:257mm;display:flex;flex-direction:column;justify-content:center;break-after:page;
+  background:linear-gradient(120deg,#0c3d1e,#125a2b 55%,#2a8a50);color:#fff;padding:22mm;border-radius:4mm;margin:0}
+.cover h1{color:#fff;font-size:34pt}.cover .k{letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#bfe3cb;font-size:10pt}
+.cover p{color:#e3f1e8;font-size:13pt}.cover .logo{background:#fff;padding:5mm 7mm;border-radius:3mm;display:inline-block;margin-bottom:14mm}
+.cover .logo img{height:16mm}.cover .meta{margin-top:12mm;font-size:10.5pt;color:#d3ebdb}
+.toc{break-after:page}.toc h2{margin-top:0}.toc ol{list-style:none;padding:0}
+.toc li{display:flex;gap:8pt;padding:3pt 0;border-bottom:1px dotted #c9d8cf}.toc .n{width:22pt;font-weight:700;color:#5b6b62}
+.toc .mod{margin-top:9pt;font-weight:800;color:#125a2b;border:0;text-transform:uppercase;font-size:9pt;letter-spacing:.06em}
+.lesson{break-before:page}
+.lesson-head{background:linear-gradient(120deg,#0c3d1e,#1d7a3e);color:#fff;border-radius:3mm;padding:9pt 13pt;margin-bottom:10pt}
+.lesson-head h1{color:#fff;font-size:17pt;margin:2pt 0}.lesson-head .k{font-size:8.5pt;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#c7e8d2}
+.lesson-head .m{font-size:9pt;color:#dbefe2}
+.objectives{background:#f3f9f5;border:1px solid #dbe5df;border-radius:2mm;padding:7pt 11pt;margin:0 0 10pt}
+.objectives h2,.takeaways h2,.kc h2{font-size:9.5pt;text-transform:uppercase;letter-spacing:.06em;margin:0 0 3pt;color:#125a2b}
+.lesson-figure{margin:0 0 10pt;break-inside:avoid}.lesson-figure img{width:100%;max-height:85mm;object-fit:contain;border:1px solid #dbe5df;border-radius:2mm;background:#f3f9f5}
+figure{margin:9pt 0;break-inside:avoid}figure svg{width:100%;height:auto}figcaption{font-size:8.5pt;color:#5b6b62;margin-top:3pt}
+.diagram{border:1px solid #dbe5df;border-radius:2mm;padding:5pt}
+.table-wrap{margin:8pt 0;border:1px solid #dbe5df;border-radius:2mm;overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:9pt}th,td{text-align:left;vertical-align:top;padding:4pt 6pt;border-bottom:1px solid #dbe5df}
+th{background:#f3f9f5}tr{break-inside:avoid}td.code{font-weight:800;font-size:12pt;text-align:center;width:34pt}
+.callout{border-left:3pt solid #1d7a3e;background:#f3f9f5;padding:6pt 10pt;margin:8pt 0;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.callout .label{display:block;font-size:8.5pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#125a2b}
+.callout.warn{border-color:#c8102e;background:#fdecef}.callout.warn .label{color:#c8102e}
+.callout.caution{border-color:#d08a00;background:#fff5e0}.callout.caution .label{color:#9a6200}
+.callout.info{border-color:#1f5f99;background:#e9f2fb}.callout.info .label{color:#1f5f99}
+.callout > :last-child{margin-bottom:0}
+.steps{list-style:none;padding:0;counter-reset:s}.steps>li{counter-increment:s;position:relative;padding-left:20pt;margin:4pt 0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:14pt;height:14pt;border-radius:50%;background:#1d7a3e;color:#fff;font-weight:800;font-size:8pt;display:flex;align-items:center;justify-content:center}
+.dialog{border:1px solid #dbe5df;border-radius:2mm;padding:4pt 10pt;margin:8pt 0;break-inside:avoid}.dialog p{margin:4pt 0}.dialog b{color:#125a2b}
+.muted{color:#5b6b62}
+.takeaways{background:#0c3d1e;color:#e8f5ec;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}.takeaways h2{color:#fff}
+.kc{border:1.5pt dashed #b9d7c3;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}
+.kc .q{font-weight:700;margin:2pt 0 4pt}.kc ol{list-style:upper-alpha}.kc .a{font-size:9pt;margin-top:4pt;color:#125a2b}
+.disclaimer{font-size:8.5pt;color:#5b6b62;border-top:1px solid #dbe5df;padding-top:6pt;margin-top:14pt}
+.tem-sort{margin:8px 0}.tem-item{border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;margin:4px 0;break-inside:avoid}.tem-q{margin:0;font-weight:700}.tem-btns,.tem-score{display:none}.tem-why{display:block!important;margin:2px 0 0}
+.flipcards{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}
+.flipcard{display:block;border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;background:#fff;text-align:left;font:inherit;break-inside:avoid}
+.flipcard .fc-front{display:block;font-weight:700;color:#1d7a3e}.flipcard .fc-front small{font-weight:400;color:#555;margin-left:6px}
+.flipcard .fc-back{display:block;font-size:.95em}.flip-hint{display:none}
+</style></head><body>
+<section class="lesson" style="break-before:auto" id="lesson-2">
+  <div class="lesson-head"><div class="k">Module 1 · The Command Course and the Captain</div>
+    <h1>Lesson 02: Authority and Responsibility of the Captain</h1><div class="m">Lesson 2 of 25 · about 12 min</div></div>
+  <div class="objectives"><h2>Learning objectives</h2><ul><li>Use the terms command, captain, responsibility and discipline correctly.</li><li>State the captain&#x27;s authority and duties in OM A §1.4 and §1.5.</li><li>Apply the command decision model.</li></ul></div>
+  <figure class="lesson-figure"><img src="../media/images/lesson-02.jpg" alt="The command decision model"><figcaption>The command decision model</figcaption></figure>
+  
+<h2>Words with an exact meaning</h2>
+<p class="flip-hint">Tap a card to turn it over.</p><div class="flipcards"><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">Command</span><span class="fc-face fc-back">The authority to give orders, and to direct and lead the aircraft and its crew.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">Captain (CDB)<small>Pilot in command</small></span><span class="fc-face fc-back">The final authority on the use of the aircraft in company operations (OM A §1.4.1).</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">Responsibility</span><span class="fc-face fc-back">Accountability. It <b>cannot be delegated</b>: giving a task to the first officer does not remove your responsibility.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">Discipline</span><span class="fc-face fc-back">Following rules and procedures that exist for a reason — and making sure the crew does too.</span></span></button></div>
+<h2>Mission and authority (OM A §1.4)</h2>
+<ul>
+<li>The captain conducts the aircraft safely and with due regard to passenger comfort, manages the flight and carries out the mission (OM A §1.4.1.1).</li>
+<li>The captain is responsible for the safety of everyone and everything on board — from door closure, on the ground, during taxi, take-off, flight and landing (OM A §1.4.2).</li>
+<li>The captain may delay or discontinue a flight if the aircraft cannot be operated, may change destination when safety requires it (and reports the reasons), and decides the fuel load within the minimum rules (OM A §1.4.3, SOP §1.11).</li>
+<li>The captain must <strong>refuse an ATC clearance</strong> that, in their judgement, affects the safe conduct of the flight (SOP §1.11).</li>
+<li>In an emergency, the captain may take any action considered necessary, even against local rules, and then informs the local authorities without delay with the reasons (OM A §1.5.5.3).</li>
+<li>The captain reports safety events, passes information to the SMS manager, takes part in safety analyses and reads published safety lessons.</li>
+</ul>
+<h2>Before and after the flight</h2>
+<p>Before the flight the captain confirms that the aircraft is fit for the planned flight and that each crew member holds the required licences and certificates. <strong>Signing</strong> the OFP, fuel request and technical log confirms that the flight can be done safely and within company policy and ANAC regulations (SOP §1.11).</p>
+<p>After the flight the captain checks that flight and aircraft reports are complete and, after an incident or accident, prevents erasure of the FDR and CVR (OM A §1.4.1.2).</p>
+<h2>Commercial role</h2>
+<p>Safety comes first, but the captain also carries commercial responsibility: punctuality, passenger comfort and information, command of the cabin crew and representation of the company (OM A §1.4.4). OM A §1.4.2 asks the captain to keep the timetable <strong>only by means compatible with safety and security</strong>. On the ground, the shift chief (chef de quart) supports the captain during irregularities.</p>
+<figure class="lesson-figure"><img src="../media/images/decision.jpg" alt="The command decision model used in all 20 practical briefings." loading="lazy"><figcaption>The command decision model used in all 20 practical briefings. <span class="muted">Source: Command Upgrade Training Briefing PL 01–PL 20.</span></figcaption></figure>
+<h2>The command decision model</h2>
+<p>All 20 briefings use the same model. Apply it aloud in the simulator and on the line, and be ready to explain it at the interview and at the line release check: <strong>fly, get safe, gather the facts, list the options, check the rules, decide and brief, act and review, inform</strong>.</p>
+<ul><li>Delegating a task never delegates responsibility.</li>
+<li>When in doubt, choose the option that keeps the most margins: time, fuel, altitude and runway.</li>
+<li>Schedule pressure is real, but the captain has the authority and the duty to delay or cancel when safety requires it.</li></ul>
+<figure class="lesson-figure"><img src="../media/images/day.jpg" alt="The captain's day: from report to secured aircraft." loading="lazy"><figcaption>The captain's day: from report to secured aircraft. <span class="muted">Source: Command Upgrade Training Briefing PL 01–PL 20.</span></figcaption></figure>
+<h2>Your turn</h2>
+<p class="flip-hint">What would you do as captain? Think, then tap the card to see the answer.</p><div class="flipcards quiz"><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">ATC clearance<small>ATC clears you to descend below the MSA in IMC, with no radar vectors and no approach procedure.</small></span><span class="fc-face fc-back">Refuse the clearance (SOP §1.11). Say <b>unable</b>, state the reason and ask for an alternative. You must refuse any clearance that affects the safe conduct of the flight.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">Local rule<small>A medical emergency forces you to land at night at an aerodrome where night landings are not authorised.</small></span><span class="fc-face fc-back">Take the action needed for the safety of the occupants (OM A §1.5.5.3), then inform the local authorities without delay and give the reasons.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">Delay<small>Operations ask you to depart on time; the aircraft has an unresolved technical doubt.</small></span><span class="fc-face fc-back">Delay. The timetable is kept only by means compatible with safety (OM A §1.4.2). Decide with maintenance control and inform the CCO.</span></span></button></div>
+  <div class="takeaways"><h2>Key takeaways</h2><ul><li>The captain is the final authority; responsibility cannot be delegated.</li><li>Refuse an unsafe clearance; in an emergency act, then report.</li><li>Your signature means the flight can be done safely and within the rules.</li><li>Fly, get safe, facts, options, rules, decide, act, inform.</li></ul></div>
+  <div class="kc"><h2>Knowledge check</h2><p class="q">In an emergency, the captain breaks a local rule to protect the occupants. What must follow?</p>
+    <ol><li>Nothing</li><li>Inform the local authorities without delay and give the reasons</li><li>Ask the first officer to sign</li><li>Wait for the company to decide</li></ol>
+    <p class="a"><b>Answer: B.</b> OM A §1.5.5.3.</p></div>
+</section><p class="disclaimer">Training material only. It does not replace the Aircraft Flight Manual, FCOM, QRH, MEL or the Domestic Airlines Operations Manual, which always take precedence.</p></body></html>

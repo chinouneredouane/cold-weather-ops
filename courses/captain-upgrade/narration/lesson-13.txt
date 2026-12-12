@@ -1,0 +1,78 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 13: PL 10 — Procedures and Crew Coordination
+
+Learning objectives:
+- Distribute tasks between PF, PM and PIC.
+- Run checklists and non-normal procedures with discipline.
+- Brief and fly stabilised approaches.
+
+PF, PM, PIC
+
+Role Main tasks
+
+PF Flies the aircraft, manages flight path and automation, calls for checklists and configuration changes.
+
+PM Monitors, communicates, reads checklists, makes standard calls, challenges deviations.
+
+PIC Whatever the seat or role, keeps the overall picture, takes the decisions, redistributes tasks when the workload changes.
+
+Normal checklists are called by the PF and read by the PM. For non-normal events the PF calls for memory items and the checklist; the PM carries them out; critical actions are cross-checked (SOP §1.22).
+
+Briefings
+
+Briefing Must contain
+
+Crew (before duty) Captain identity, delays, flight time, weather, turbulence, MEL items, cabin communication, flight deck entry and exit, security password (SOP §2.1, §2.2).
+
+Take-off (PF) Technical status and HIL items, runway, mass, power, flaps, speeds, SID, engine-out procedure, acceleration altitude, MSA, rejected take-off criteria, return plan (SOP §2.3).
+
+Approach (before TOD) Weather, terrain and MSA, approach type and radio set-up, minima, missed approach, runway condition and landing distance, go-around mass, taxi route, threats (SOP §2.18.1).
+
+A good briefing is short, specific and focused on threats.
+
+Failure management method
+
+Control the aircraft — decide who is PF; for complex failures consider giving control to the first officer.
+
+Get safe — safe altitude, terrain clearance, vectors or hold; PAN PAN or MAYDAY; on approach a go-around may be safest.
+
+Identify and apply — memory items, then the QRH; read the title aloud.
+
+Tidy up — remaining normal checklists, cabin safety.
+
+Analyse and decide — nearest suitable airport or continue? Weather, fuel, passengers, services, maintenance (SOP §3.23).
+
+Inform — cabin crew, passengers, company.
+
+Stabilised approach (SOP §2.19)
+
+Stable by 1,000 ft AFE in IMC and 500 ft AFE in VMC : correct path, speed within tolerance, landing configuration, sink rate not above 1,000 ft/min, power appropriate, briefings and checklists complete. Otherwise go around. No disciplinary action is taken against a crew for a go-around flown to meet these criteria.
+
+Key SOP events
+
+TCAS RA: follow it (§3.12). EGPWS warning: autopilot off, go-around power, pitch up to the stick shaker, inform ATC (§3.13).
+
+Pilot incapacitation: PF fails to respond to two deviation calls — the PM takes control (§3.18.1).
+
+Circuit breakers: no in-flight reset unless imperative or QRH-directed; never twice; wait 3 s (§3.11).
+
+Your turn
+
+Choose the captain's decision for each situation.
+IMC, 1,000 ft AFE: speed VREF + 25 kt, flaps not yet at landing setting.
+Continue Go around Take control
+Go around — Not stable at 1,000 ft in IMC: go around.
+
+VMC, 500 ft AFE: on path, landing configuration, speed VREF + 5 kt, checklist complete.
+Continue Go around Take control
+Continue — Stable: continue.
+
+The PF does not respond to two deviation calls.
+Continue Go around Take control
+Take control — Assume incapacitation and take control (SOP §3.18.1).
+
+Key takeaways:
+- PF flies, PM monitors, PIC decides.
+- Memory items, QRH, then normal checklists.
+- Not stable at 1,000 ft IMC / 500 ft VMC: go around.
+- Two unanswered calls: take control.

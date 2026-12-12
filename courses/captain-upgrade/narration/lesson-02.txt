@@ -1,0 +1,57 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 2: Authority and Responsibility of the Captain
+
+Learning objectives:
+- Use the terms command, captain, responsibility and discipline correctly.
+- State the captain's authority and duties in OM A §1.4 and §1.5.
+- Apply the command decision model.
+
+Words with an exact meaning
+
+Tap a card to turn it over.
+Command The authority to give orders, and to direct and lead the aircraft and its crew. Captain (CDB) Pilot in command The final authority on the use of the aircraft in company operations (OM A §1.4.1). Responsibility Accountability. It cannot be delegated : giving a task to the first officer does not remove your responsibility. Discipline Following rules and procedures that exist for a reason — and making sure the crew does too.
+
+Mission and authority (OM A §1.4)
+
+The captain conducts the aircraft safely and with due regard to passenger comfort, manages the flight and carries out the mission (OM A §1.4.1.1).
+
+The captain is responsible for the safety of everyone and everything on board — from door closure, on the ground, during taxi, take-off, flight and landing (OM A §1.4.2).
+
+The captain may delay or discontinue a flight if the aircraft cannot be operated, may change destination when safety requires it (and reports the reasons), and decides the fuel load within the minimum rules (OM A §1.4.3, SOP §1.11).
+
+The captain must refuse an ATC clearance that, in their judgement, affects the safe conduct of the flight (SOP §1.11).
+
+In an emergency, the captain may take any action considered necessary, even against local rules, and then informs the local authorities without delay with the reasons (OM A §1.5.5.3).
+
+The captain reports safety events, passes information to the SMS manager, takes part in safety analyses and reads published safety lessons.
+
+Before and after the flight
+
+Before the flight the captain confirms that the aircraft is fit for the planned flight and that each crew member holds the required licences and certificates. Signing the OFP, fuel request and technical log confirms that the flight can be done safely and within company policy and ANAC regulations (SOP §1.11).
+
+After the flight the captain checks that flight and aircraft reports are complete and, after an incident or accident, prevents erasure of the FDR and CVR (OM A §1.4.1.2).
+
+Commercial role
+
+Safety comes first, but the captain also carries commercial responsibility: punctuality, passenger comfort and information, command of the cabin crew and representation of the company (OM A §1.4.4). OM A §1.4.2 asks the captain to keep the timetable only by means compatible with safety and security . On the ground, the shift chief (chef de quart) supports the captain during irregularities.
+
+The command decision model
+
+All 20 briefings use the same model. Apply it aloud in the simulator and on the line, and be ready to explain it at the interview and at the line release check: fly, get safe, gather the facts, list the options, check the rules, decide and brief, act and review, inform .
+
+Delegating a task never delegates responsibility.
+
+When in doubt, choose the option that keeps the most margins: time, fuel, altitude and runway.
+
+Schedule pressure is real, but the captain has the authority and the duty to delay or cancel when safety requires it.
+
+Your turn
+
+What would you do as captain? Think, then tap the card to see the answer.
+ATC clearance ATC clears you to descend below the MSA in IMC, with no radar vectors and no approach procedure. Refuse the clearance (SOP §1.11). Say unable , state the reason and ask for an alternative. You must refuse any clearance that affects the safe conduct of the flight. Local rule A medical emergency forces you to land at night at an aerodrome where night landings are not authorised. Take the action needed for the safety of the occupants (OM A §1.5.5.3), then inform the local authorities without delay and give the reasons. Delay Operations ask you to depart on time; the aircraft has an unresolved technical doubt. Delay. The timetable is kept only by means compatible with safety (OM A §1.4.2). Decide with maintenance control and inform the CCO.
+
+Key takeaways:
+- The captain is the final authority; responsibility cannot be delegated.
+- Refuse an unsafe clearance; in an emergency act, then report.
+- Your signature means the flight can be done safely and within the rules.
+- Fly, get safe, facts, options, rules, decide, act, inform.

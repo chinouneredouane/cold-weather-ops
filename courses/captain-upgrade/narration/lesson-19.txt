@@ -1,0 +1,64 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 19: PL 14 — Fire Management
+
+Learning objectives:
+- Apply the engine fire procedure.
+- Coordinate flight crew and cabin crew on a cabin fire.
+- Manage a landing gear or brake fire and use distress messages correctly.
+
+Emergency protocol
+
+Any fire on board is an emergency: MAYDAY, nearest suitable aerodrome, land as soon as possible. A cabin fire can become uncontrollable within minutes; a fire that is "out" may restart.
+
+Message Use
+
+MAYDAY ×3 Grave and imminent danger, immediate assistance required (fire, severe damage).
+
+PAN PAN ×3 Urgent situation, no immediate assistance (sick passenger, minor failure).
+
+SÉCURITÉ ×3 Safety information.
+
+Engine fire in flight
+
+Fly: PF keeps control; above 400 ft unless the SOP differs.
+
+Identify: fire warning and engine confirmed by both pilots.
+
+Memory items: power lever idle, condition/fuel lever off, fire handle pulled, first agent (as QRH).
+
+If the warning persists after the QRH time: second agent.
+
+Fire persists after both agents: land immediately at the nearest suitable aerodrome; prepare evacuation.
+
+MAYDAY, NITS to the cabin, PA; fire services on landing.
+
+Cabin fire and smoke
+
+Flight crew Cabin crew
+
+Masks and goggles, 100 %, communication Locate the source; alert the flight deck
+
+Smoke/fumes QRH; isolate the source Fight the fire: extinguisher, PBE, team roles
+
+MAYDAY; descend; nearest suitable aerodrome Move passengers away; wet cloths; report every 2–3 min
+
+Prepare landing and possible evacuation Prepare the cabin for landing and evacuation
+
+Captain's warning: if the fire is not confirmed out and under control, land immediately — do not wait for a better aerodrome. Toilet and oven fires are common: check them first.
+
+Landing gear and brake fire
+
+May follow an RTO or heavy braking. In flight: QRH (often gear down to cool, within limits). On the ground: stop, inform ATC and fire services, keep passengers on board away from the wheels unless fire spreads, then evacuate on the side away from the fire.
+
+Know every extinguisher (Halon for cabin, electrical and fuel fires; water for paper and fabric), the PBE and the crash axe. Report the event in the technical log and the company reporting system.
+
+Your turn
+
+What would you do as captain? Think, then tap the card to see the answer.
+Oven fire The senior cabin crew reports smoke from a galley oven, now out, 45 min from destination; a suitable aerodrome is 15 min away. MAYDAY, divert to the nearest suitable aerodrome. A fire that is out may restart; get reports every 2–3 min and prepare the cabin. Second agent Engine fire warning still on 30 s after the first agent. Discharge the second agent as the QRH. If the fire persists, land immediately and prepare an evacuation.
+
+Key takeaways:
+- Fire = MAYDAY.
+- Engine fire: identify, memory items, second agent if needed.
+- Cabin fire: masks, descend, divert, land as soon as possible.
+- Not confirmed out: land immediately.

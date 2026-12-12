@@ -1,0 +1,58 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 16: PL 15 and PL 16 — Landing Gear and High-Lift Device Failures
+
+Learning objectives:
+- Manage gear retraction and extension failures.
+- Apply gear-down flight effects.
+- Manage flap/slat failures and fly a flapless landing.
+
+Gear retraction failure (PL 15)
+
+Fly the aircraft below VLE, then troubleshoot with the QRH: indications, WOW logic, hydraulics, circuit breakers. Do not cycle the gear repeatedly.
+
+Gear-down flight
+
+Effect Consequence
+
+Speed limited to VLE Longer flight: check duty time.
+
+Drag increased Fuel burn much higher — use OM B gear-down data.
+
+Ceiling reduced Lower practical and OEI ceiling: check the MSA on the whole route.
+
+Climb gradient reduced Take-off, go-around and N-1 limits change.
+
+Abnormal landing
+
+Nose gear not locked: aft CG if possible, land on the mains, hold the nose up, lower it gently; minimum braking.
+
+One main gear not locked: land on the side of the good gear, keep the wing up with aileron, stay straight; prepare for evacuation.
+
+All gear up: long approach, emergency services alerted, flaps as QRH, gentle touchdown, shut down as QRH, evacuate.
+
+Cabin: NITS to the senior cabin crew (nature, intentions, time, special instructions), brace position, exits assigned; coordinate with ATC and rescue services.
+
+Flap and slat failures (PL 16)
+
+Respect VFE for the actual flap position; troubleshoot with the QRH (asymmetry, jam, hydraulic or electrical cause).
+
+Extension failure on the ground : the take-off configuration cannot be set — back to the stand, call maintenance.
+
+Extension failure in approach: QRH, recompute VREF and landing distance with the QRH factors; consider a longer runway or a diversion.
+
+Alternate flap extension is slower: start early on a long final.
+
+Flapless landing
+
+Higher speed, flatter attitude, longer roll and tail-strike risk. Choose the longest runway, stabilise early on a longer and flatter final, small flare without holding off, maximum reverse and braking as required, and brief the flapless go-around (no flap selection unless the QRH says so).
+
+Your turn
+
+What would you do as captain? Think, then tap the card to see the answer.
+Gear will not retract After take-off from a coastal aerodrome, the gear will not retract; the weather at departure is good and the route crosses mountains with icing forecast. Return to departure: icing and terrain are not compatible with gear-down flight. Stay below VLE, apply the QRH, inform ATC, cabin and CCO. Three green? After alternate extension, one green light is missing. Confirm with the second indication system; ask for a visual check by a low pass; prepare cabin and rescue services. Flaps at taxi During taxi the flaps do not extend to the take-off setting. Back to the stand: the take-off configuration cannot be set. Call maintenance.
+
+Key takeaways:
+- Fly first, below VLE / VFE; troubleshoot with the QRH.
+- Gear-down flight: more fuel, lower ceiling.
+- Alternate extension exactly as the QRH; verify three green.
+- Flapless: higher speed, long roll, tail-strike risk.

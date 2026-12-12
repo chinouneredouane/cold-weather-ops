@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Lesson 05: PL 08 — Air Traffic Regulations — Captain Upgrade — Command Course</title>
+<style>
+@page{size:A4;margin:18mm 16mm 20mm}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#24342b;font-size:10.5pt;line-height:1.5;margin:0}
+h1,h2,h3{color:#14231b;line-height:1.25;break-after:avoid}
+h1{font-size:21pt;margin:0 0 6pt}h2{font-size:14pt;margin:16pt 0 6pt}h3{font-size:12pt;margin:12pt 0 4pt}
+p{margin:0 0 7pt}ul,ol{margin:0 0 8pt;padding-left:16pt}li{margin:2pt 0}
+a{color:#125a2b;text-decoration:none}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f9f5;border:1px solid #dbe5df;padding:0 3pt;border-radius:3pt}
+.cover{height:257mm;display:flex;flex-direction:column;justify-content:center;break-after:page;
+  background:linear-gradient(120deg,#0c3d1e,#125a2b 55%,#2a8a50);color:#fff;padding:22mm;border-radius:4mm;margin:0}
+.cover h1{color:#fff;font-size:34pt}.cover .k{letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#bfe3cb;font-size:10pt}
+.cover p{color:#e3f1e8;font-size:13pt}.cover .logo{background:#fff;padding:5mm 7mm;border-radius:3mm;display:inline-block;margin-bottom:14mm}
+.cover .logo img{height:16mm}.cover .meta{margin-top:12mm;font-size:10.5pt;color:#d3ebdb}
+.toc{break-after:page}.toc h2{margin-top:0}.toc ol{list-style:none;padding:0}
+.toc li{display:flex;gap:8pt;padding:3pt 0;border-bottom:1px dotted #c9d8cf}.toc .n{width:22pt;font-weight:700;color:#5b6b62}
+.toc .mod{margin-top:9pt;font-weight:800;color:#125a2b;border:0;text-transform:uppercase;font-size:9pt;letter-spacing:.06em}
+.lesson{break-before:page}
+.lesson-head{background:linear-gradient(120deg,#0c3d1e,#1d7a3e);color:#fff;border-radius:3mm;padding:9pt 13pt;margin-bottom:10pt}
+.lesson-head h1{color:#fff;font-size:17pt;margin:2pt 0}.lesson-head .k{font-size:8.5pt;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#c7e8d2}
+.lesson-head .m{font-size:9pt;color:#dbefe2}
+.objectives{background:#f3f9f5;border:1px solid #dbe5df;border-radius:2mm;padding:7pt 11pt;margin:0 0 10pt}
+.objectives h2,.takeaways h2,.kc h2{font-size:9.5pt;text-transform:uppercase;letter-spacing:.06em;margin:0 0 3pt;color:#125a2b}
+.lesson-figure{margin:0 0 10pt;break-inside:avoid}.lesson-figure img{width:100%;max-height:85mm;object-fit:contain;border:1px solid #dbe5df;border-radius:2mm;background:#f3f9f5}
+figure{margin:9pt 0;break-inside:avoid}figure svg{width:100%;height:auto}figcaption{font-size:8.5pt;color:#5b6b62;margin-top:3pt}
+.diagram{border:1px solid #dbe5df;border-radius:2mm;padding:5pt}
+.table-wrap{margin:8pt 0;border:1px solid #dbe5df;border-radius:2mm;overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:9pt}th,td{text-align:left;vertical-align:top;padding:4pt 6pt;border-bottom:1px solid #dbe5df}
+th{background:#f3f9f5}tr{break-inside:avoid}td.code{font-weight:800;font-size:12pt;text-align:center;width:34pt}
+.callout{border-left:3pt solid #1d7a3e;background:#f3f9f5;padding:6pt 10pt;margin:8pt 0;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.callout .label{display:block;font-size:8.5pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#125a2b}
+.callout.warn{border-color:#c8102e;background:#fdecef}.callout.warn .label{color:#c8102e}
+.callout.caution{border-color:#d08a00;background:#fff5e0}.callout.caution .label{color:#9a6200}
+.callout.info{border-color:#1f5f99;background:#e9f2fb}.callout.info .label{color:#1f5f99}
+.callout > :last-child{margin-bottom:0}
+.steps{list-style:none;padding:0;counter-reset:s}.steps>li{counter-increment:s;position:relative;padding-left:20pt;margin:4pt 0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:14pt;height:14pt;border-radius:50%;background:#1d7a3e;color:#fff;font-weight:800;font-size:8pt;display:flex;align-items:center;justify-content:center}
+.dialog{border:1px solid #dbe5df;border-radius:2mm;padding:4pt 10pt;margin:8pt 0;break-inside:avoid}.dialog p{margin:4pt 0}.dialog b{color:#125a2b}
+.muted{color:#5b6b62}
+.takeaways{background:#0c3d1e;color:#e8f5ec;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}.takeaways h2{color:#fff}
+.kc{border:1.5pt dashed #b9d7c3;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}
+.kc .q{font-weight:700;margin:2pt 0 4pt}.kc ol{list-style:upper-alpha}.kc .a{font-size:9pt;margin-top:4pt;color:#125a2b}
+.disclaimer{font-size:8.5pt;color:#5b6b62;border-top:1px solid #dbe5df;padding-top:6pt;margin-top:14pt}
+.tem-sort{margin:8px 0}.tem-item{border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;margin:4px 0;break-inside:avoid}.tem-q{margin:0;font-weight:700}.tem-btns,.tem-score{display:none}.tem-why{display:block!important;margin:2px 0 0}
+.flipcards{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}
+.flipcard{display:block;border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;background:#fff;text-align:left;font:inherit;break-inside:avoid}
+.flipcard .fc-front{display:block;font-weight:700;color:#1d7a3e}.flipcard .fc-front small{font-weight:400;color:#555;margin-left:6px}
+.flipcard .fc-back{display:block;font-size:.95em}.flip-hint{display:none}
+</style></head><body>
+<section class="lesson" style="break-before:auto" id="lesson-5">
+  <div class="lesson-head"><div class="k">Module 2 · Operational Framework</div>
+    <h1>Lesson 05: PL 08 — Air Traffic Regulations</h1><div class="m">Lesson 5 of 25 · about 11 min</div></div>
+  <div class="objectives"><h2>Learning objectives</h2><ul><li>Distinguish flight rules from meteorological conditions.</li><li>Manage flight plans and ATS.</li><li>Apply radio failure and interception procedures; report correctly.</li></ul></div>
+  <figure class="lesson-figure"><img src="../media/images/lesson-05.jpg" alt="Radio failure decision"><figcaption>Radio failure decision</figcaption></figure>
+  
+<h2>Flight rules and weather</h2>
+<p>IFR or VFR is a <strong>rule</strong>; IMC or VMC is the <strong>weather</strong>. A company IFR flight may be flown in VMC, but a VFR flight may never continue into IMC. IFR is the standard for all commercial flights; VFR is exceptional (ferry, positioning) and only when approved. Minimum IFR altitudes are in OM C section 1.</p>
+<h2>Flight plans</h2>
+<p>Every company flight is covered by an ATC flight plan, individual or repetitive (RPL). The captain checks that the filed plan matches the OFP — route, level, speed, alternates, equipment codes.</p>
+<ul><li>Delay: update the plan when the delay exceeds the AIP tolerance.</li>
+<li>Change of aircraft or degraded equipment (RNAV or RVSM capability lost): amend the equipment codes.</li>
+<li>IFR plans close automatically on landing at a controlled aerodrome; otherwise the crew closes them.</li></ul>
+<h2>Air traffic services</h2>
+<table><thead><tr><th>Service</th><th>Captain's use</th></tr></thead><tbody>
+<tr><td>Air traffic control</td><td>Clearances and instructions — accept only those that are safe.</td></tr>
+<tr><td>Flight information</td><td>Weather, aerodrome status, traffic information.</td></tr>
+<tr><td>Alerting</td><td>Triggered by MAYDAY/PAN or by loss of contact.</td></tr>
+<tr><td>Radar</td><td>Identification and vectors — remain aware of terrain when vectored.</td></tr>
+</tbody></table>
+<p><strong>Captain's warning:</strong> a radar vector does not transfer terrain responsibility in every case. Know the minimum safe altitude at all times and question any clearance below it.</p>
+<figure class="lesson-figure"><img src="../media/images/radiofail.jpg" alt="Radio communication failure decision (OM C §6.1 and the AIP)." loading="lazy"><figcaption>Radio communication failure decision (OM C §6.1 and the AIP). <span class="muted">Source: Command Upgrade Training Briefing PL 01–PL 20.</span></figcaption></figure>
+<h2>Radio communication failure</h2>
+<p>First try every means: other frequencies, second VHF, relay by another aircraft, company frequency. Then apply OM C §6.1 and the AIP of the State: <strong>squawk 7600</strong>. In VMC, continue in VMC, land at the nearest suitable aerodrome and report arrival by any means. In IMC, keep the last assigned level and speed for the time required, then the flight-planned profile; proceed to the approach fix, hold and start the approach at or close to the expected time.</p>
+<h2>Visual signals and interception</h2>
+<p>Light signals and interception signals are in ICAO Annex 2 and the Jeppesen emergency pages. If intercepted: follow the interceptor's instructions, try to contact it on 121.5 MHz, squawk 7700 unless instructed otherwise, and inform ATC. A flashing red light from the tower: in flight, aerodrome unsafe, do not land; on the ground, taxi clear of the landing area.</p>
+<h2>Reporting</h2>
+<p>Report every Airprox by radio at once and confirm in writing. Incidents go through the company reporting system (OM A sections 11 and 14). After an accident or serious incident: report to the authorities and the operator within the legal delay, protect the flight recorders, record the facts.</p>
+<h2>Your turn</h2>
+<p class="flip-hint">Choose the captain's decision for each situation.</p><div class="tem-sort"><div class="tem-item" data-answer="vmc"><p class="tem-q">Radio failure confirmed in VMC, 40 NM from destination.</p><div class="tem-btns"><button type="button" data-c="vmc">VMC procedure</button><button type="button" data-c="imc">IMC procedure</button><button type="button" data-c="question">Question ATC</button></div><p class="tem-why" hidden><b>VMC procedure</b> — Squawk 7600, continue in VMC, land at the nearest suitable aerodrome and report arrival.</p></div><div class="tem-item" data-answer="imc"><p class="tem-q">Radio failure confirmed in IMC in cruise.</p><div class="tem-btns"><button type="button" data-c="vmc">VMC procedure</button><button type="button" data-c="imc">IMC procedure</button><button type="button" data-c="question">Question ATC</button></div><p class="tem-why" hidden><b>IMC procedure</b> — Squawk 7600, keep last assigned level and speed for the required time, then the flight-planned profile and approach.</p></div><div class="tem-item" data-answer="question"><p class="tem-q">You are vectored below the MSA at night with no explanation.</p><div class="tem-btns"><button type="button" data-c="vmc">VMC procedure</button><button type="button" data-c="imc">IMC procedure</button><button type="button" data-c="question">Question ATC</button></div><p class="tem-why" hidden><b>Question ATC</b> — Question the clearance: terrain responsibility may remain yours.</p></div><p class="tem-score" aria-live="polite"></p></div>
+  <div class="takeaways"><h2>Key takeaways</h2><ul><li>IFR/VFR is a rule; IMC/VMC is the weather.</li><li>Check the filed flight plan against the OFP.</li><li>Know the radio failure procedure before you need it.</li><li>Airprox: radio at once, then in writing.</li></ul></div>
+  <div class="kc"><h2>Knowledge check</h2><p class="q">Squawk code for radio communication failure:</p>
+    <ol><li>7500</li><li>7600</li><li>7700</li><li>2000</li></ol>
+    <p class="a"><b>Answer: B.</b> 7600.</p></div>
+</section><p class="disclaimer">Training material only. It does not replace the Aircraft Flight Manual, FCOM, QRH, MEL or the Domestic Airlines Operations Manual, which always take precedence.</p></body></html>

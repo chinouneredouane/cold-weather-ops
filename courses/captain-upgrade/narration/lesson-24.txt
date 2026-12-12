@@ -1,0 +1,60 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 24: What Changes in Command: Ground Operations, MEL and Fleet Differences
+
+Learning objectives:
+- Take responsibility for pushback, taxi, de-icing and delays.
+- Accept an aircraft with MEL items.
+- Know the Q400 and B737-800 differences that matter to a captain.
+
+Situations that change when you are in command
+
+Pushback and start: from the moment the aircraft is ready to move, the captain is responsible (OM A §1.4.2). Clear signal from the ground crew: doors closed, checks complete, area clear (SOP §2.6–2.9).
+
+Taxi and runway incursion: airport diagram, brief the taxi route, write complex clearances, never stop on a runway, clear the approach path visually before lining up, query ATC if take-off clearance is late (SOP §1.34).
+
+Engine care: battery cart or APU, taxi on both engines, cabin bleed off for take-off, reverse only when needed, cool the engines before shutdown (SOP §2.29). Use reverse as required when stopping distance is critical (SOP §3.22).
+
+De-icing: clean aircraft concept, holdover times, post-treatment check by a qualified person (OM A §8.2.3).
+
+Delays: technical — decide with maintenance control, record in the ATL; ATC — check fuel and duty time; passengers — inform early and honestly; use the company delay codes (OM A §2.8).
+
+The MEL (MEL §II–V, OM A §8.6)
+
+The MEL does not relieve the commander of deciding that the aircraft is fit. The PIC may require more equipment than the MEL minimum when essential for safety. (O) = operating procedure, (M) = maintenance procedure; repair categories A to D set the repair interval. With several items inoperative, check for interactions and the added workload.
+
+Fleet notes: runway limits
+
+Item Dash 8-Q400 B737-800
+
+Max crosswind 32 kt dry or wet; 14 kt standing water, slush, loose snow; 20 kt compacted snow 33 kt demonstrated dry; 25 kt wet good braking; lower for medium/poor
+
+Max tailwind 10 kt (5 kt steep approach) 10 kt
+
+Contaminated take-off Reduced power prohibited; 6 cm; 15 mm; 6,000 ft Fixed derate allowed; assumed temperature not allowed
+
+Fleet notes: operations
+
+Item Dash 8-Q400 B737-800
+
+Low visibility CAT I only; LVP not applicable CAT II; CAT IIIA runways in OM C; OM D course
+
+Max altitude 27,000 ft with drop-out system; 25,000 ft without 41,000 ft; VMO 340 kt / MMO 0.82
+
+RTO 80 kt–V1 Fire, engine failure, predictive windshear, aircraft unsafe Major malfunctions: engine failure or fire, fire warning, windshear warning, runway incursion, safety
+
+Stabilised approach 1,000 ft AFE IMC; 500 ft AFE VMC (SOP Q400 §2.19; SOP 737 §2.21)
+
+Pilot incapacitation SOP §3.18.1 SOP §3.56
+
+Always brief the criteria and limits for the aircraft you are flying, and report any difference you find to the training department.
+
+Your turn
+
+What would you do as captain? Think, then tap the card to see the answer.
+Two MEL items You accept an aircraft with one pack and the APU inoperative for a hot-day sector to the south. Check each MEL item, their interaction (cooling, start, bleed) and the added workload. You may refuse or require more equipment if essential for safety. Late take-off clearance Lined up, you have waited two minutes without a take-off clearance. Query ATC (SOP §1.34): a late clearance may hide a runway incursion or a forgotten aircraft.
+
+Key takeaways:
+- Pushback, taxi and de-icing are now your responsibility.
+- The MEL does not decide for you: the PIC may require more.
+- Know the fleet differences; brief the aircraft you fly.
+- Manage delays with fuel and duty time in mind.

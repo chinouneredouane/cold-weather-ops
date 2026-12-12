@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Lesson 01: The Command Course (OM D §2.2) — Captain Upgrade — Command Course</title>
+<style>
+@page{size:A4;margin:18mm 16mm 20mm}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#24342b;font-size:10.5pt;line-height:1.5;margin:0}
+h1,h2,h3{color:#14231b;line-height:1.25;break-after:avoid}
+h1{font-size:21pt;margin:0 0 6pt}h2{font-size:14pt;margin:16pt 0 6pt}h3{font-size:12pt;margin:12pt 0 4pt}
+p{margin:0 0 7pt}ul,ol{margin:0 0 8pt;padding-left:16pt}li{margin:2pt 0}
+a{color:#125a2b;text-decoration:none}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f9f5;border:1px solid #dbe5df;padding:0 3pt;border-radius:3pt}
+.cover{height:257mm;display:flex;flex-direction:column;justify-content:center;break-after:page;
+  background:linear-gradient(120deg,#0c3d1e,#125a2b 55%,#2a8a50);color:#fff;padding:22mm;border-radius:4mm;margin:0}
+.cover h1{color:#fff;font-size:34pt}.cover .k{letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#bfe3cb;font-size:10pt}
+.cover p{color:#e3f1e8;font-size:13pt}.cover .logo{background:#fff;padding:5mm 7mm;border-radius:3mm;display:inline-block;margin-bottom:14mm}
+.cover .logo img{height:16mm}.cover .meta{margin-top:12mm;font-size:10.5pt;color:#d3ebdb}
+.toc{break-after:page}.toc h2{margin-top:0}.toc ol{list-style:none;padding:0}
+.toc li{display:flex;gap:8pt;padding:3pt 0;border-bottom:1px dotted #c9d8cf}.toc .n{width:22pt;font-weight:700;color:#5b6b62}
+.toc .mod{margin-top:9pt;font-weight:800;color:#125a2b;border:0;text-transform:uppercase;font-size:9pt;letter-spacing:.06em}
+.lesson{break-before:page}
+.lesson-head{background:linear-gradient(120deg,#0c3d1e,#1d7a3e);color:#fff;border-radius:3mm;padding:9pt 13pt;margin-bottom:10pt}
+.lesson-head h1{color:#fff;font-size:17pt;margin:2pt 0}.lesson-head .k{font-size:8.5pt;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#c7e8d2}
+.lesson-head .m{font-size:9pt;color:#dbefe2}
+.objectives{background:#f3f9f5;border:1px solid #dbe5df;border-radius:2mm;padding:7pt 11pt;margin:0 0 10pt}
+.objectives h2,.takeaways h2,.kc h2{font-size:9.5pt;text-transform:uppercase;letter-spacing:.06em;margin:0 0 3pt;color:#125a2b}
+.lesson-figure{margin:0 0 10pt;break-inside:avoid}.lesson-figure img{width:100%;max-height:85mm;object-fit:contain;border:1px solid #dbe5df;border-radius:2mm;background:#f3f9f5}
+figure{margin:9pt 0;break-inside:avoid}figure svg{width:100%;height:auto}figcaption{font-size:8.5pt;color:#5b6b62;margin-top:3pt}
+.diagram{border:1px solid #dbe5df;border-radius:2mm;padding:5pt}
+.table-wrap{margin:8pt 0;border:1px solid #dbe5df;border-radius:2mm;overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:9pt}th,td{text-align:left;vertical-align:top;padding:4pt 6pt;border-bottom:1px solid #dbe5df}
+th{background:#f3f9f5}tr{break-inside:avoid}td.code{font-weight:800;font-size:12pt;text-align:center;width:34pt}
+.callout{border-left:3pt solid #1d7a3e;background:#f3f9f5;padding:6pt 10pt;margin:8pt 0;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.callout .label{display:block;font-size:8.5pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#125a2b}
+.callout.warn{border-color:#c8102e;background:#fdecef}.callout.warn .label{color:#c8102e}
+.callout.caution{border-color:#d08a00;background:#fff5e0}.callout.caution .label{color:#9a6200}
+.callout.info{border-color:#1f5f99;background:#e9f2fb}.callout.info .label{color:#1f5f99}
+.callout > :last-child{margin-bottom:0}
+.steps{list-style:none;padding:0;counter-reset:s}.steps>li{counter-increment:s;position:relative;padding-left:20pt;margin:4pt 0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:14pt;height:14pt;border-radius:50%;background:#1d7a3e;color:#fff;font-weight:800;font-size:8pt;display:flex;align-items:center;justify-content:center}
+.dialog{border:1px solid #dbe5df;border-radius:2mm;padding:4pt 10pt;margin:8pt 0;break-inside:avoid}.dialog p{margin:4pt 0}.dialog b{color:#125a2b}
+.muted{color:#5b6b62}
+.takeaways{background:#0c3d1e;color:#e8f5ec;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}.takeaways h2{color:#fff}
+.kc{border:1.5pt dashed #b9d7c3;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}
+.kc .q{font-weight:700;margin:2pt 0 4pt}.kc ol{list-style:upper-alpha}.kc .a{font-size:9pt;margin-top:4pt;color:#125a2b}
+.disclaimer{font-size:8.5pt;color:#5b6b62;border-top:1px solid #dbe5df;padding-top:6pt;margin-top:14pt}
+.tem-sort{margin:8px 0}.tem-item{border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;margin:4px 0;break-inside:avoid}.tem-q{margin:0;font-weight:700}.tem-btns,.tem-score{display:none}.tem-why{display:block!important;margin:2px 0 0}
+.flipcards{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}
+.flipcard{display:block;border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;background:#fff;text-align:left;font:inherit;break-inside:avoid}
+.flipcard .fc-front{display:block;font-weight:700;color:#1d7a3e}.flipcard .fc-front small{font-weight:400;color:#555;margin-left:6px}
+.flipcard .fc-back{display:block;font-size:.95em}.flip-hint{display:none}
+</style></head><body>
+<section class="lesson" style="break-before:auto" id="lesson-1">
+  <div class="lesson-head"><div class="k">Module 1 · The Command Course and the Captain</div>
+    <h1>Lesson 01: The Command Course (OM D §2.2)</h1><div class="m">Lesson 1 of 25 · about 12 min</div></div>
+  <div class="objectives"><h2>Learning objectives</h2><ul><li>Describe the steps of the command course from selection to release.</li><li>State the entry conditions for each fleet.</li><li>Explain how the evaluation, the line training and the line release check are conducted.</li></ul></div>
+  <figure class="lesson-figure"><img src="../media/images/lesson-01.jpg" alt="The command upgrade course"><figcaption>The command upgrade course</figcaption></figure>
+  
+<h2>Why a command course?</h2>
+<p>The command course turns an experienced first officer into a captain: a pilot who holds the leadership, the knowledge and the decision-making capacity to carry the <strong>final legal responsibility</strong> for the flight. Handling skill is assumed; the course develops <strong>command judgement</strong>.</p>
+<p>Most pilots who struggle as captain do so because their knowledge of the rules is incomplete or not applied — not because they lack handling skill. You are expected to know where each rule is written, and to apply it.</p>
+<p>OM D §2.2 (Specific training for captains) defines the course. It is for company first officers going to their first command on a type they already hold. Officers with command experience on another multi-pilot aircraft follow a shorter version.</p>
+<figure class="lesson-figure"><img src="../media/images/course.jpg" alt="The command upgrade course, from selection to the CRM/TEM verification (OM D §2.2)." loading="lazy"><figcaption>The command upgrade course, from selection to the CRM/TEM verification (OM D §2.2). <span class="muted">Source: Command Upgrade Training Briefing PL 01–PL 20.</span></figcaption></figure>
+<h2>Selection</h2>
+<table><thead><tr><th>Step</th><th>What happens</th><th>OM D</th></tr></thead><tbody>
+<tr><td>Selection file</td><td>After a call for candidates from the Flight Operations Director: request for admission, logbook pages, pilot-in-line theory certificate.</td><td>§2.2.2</td></tr>
+<tr><td>Preliminary screening</td><td>Within 10 days after the call closes, the RDFE and the college of instructors list the eligible candidates, ranked by professional seniority.</td><td>§2.2.2.1</td></tr>
+<tr><td>Evaluation course</td><td>Ground evaluation (2 h written test, 1 h interview) and a flight evaluation of at least <strong>6 sectors with 3 different TRIs</strong>.</td><td>§2.2.1.3, §2.2.2.2</td></tr>
+<tr><td>Final screening</td><td>Flight Operations Director and RDFE decide: both evaluations satisfactory, at least 4 of 5 opinions satisfactory; ranking by merit.</td><td>§2.2.3</td></tr>
+</tbody></table>
+<h2>Entry conditions (OM D §2.2.1.2, §2.2.2.1)</h2>
+<table><thead><tr><th>Condition</th><th>Requirement</th></tr></thead><tbody>
+<tr><td>Dash 8-Q200</td><td>2,500 h total, of which 2,000 h on multi-pilot aircraft</td></tr>
+<tr><td>Dash 8-Q400</td><td>3,000 h total, of which 2,500 h on multi-pilot aircraft</td></tr>
+<tr><td>B737-800</td><td>4,000 h total, of which 3,500 h on multi-pilot aircraft</td></tr>
+<tr><td>Age</td><td>Below 56 years at screening</td></tr>
+<tr><td>Theory</td><td>Pilot-in-line theory course certificate</td></tr>
+<tr><td>Record</td><td>No unsatisfactory check in the last 2 years; no second-degree company or ANAC sanction in the last 2 years; no negative opinion in the last four ECP summary sheets</td></tr>
+</tbody></table>
+<p>A candidate who fails the evaluation course cannot apply again for two years. A candidate who is not selected keeps the evaluation valid for 12 months. A candidate who fails more than once during the command course can no longer claim a command course (OM D §2.2.3).</p>
+<h2>Training phases</h2>
+<ul>
+<li><strong>Phase 1 — ground:</strong> company policy and the captain's role (one day), systems, normal, abnormal and emergency procedures, mass and balance, MEL/CDL, performance, safety and rescue, CRM/TEM (§2.2.4).</li>
+<li><strong>Phase 2 — simulator and aircraft:</strong> left-seat familiarisation; 4 fixed-base sessions of 4 h (one is a check) and 9 full flight simulator sessions of 4 h; a 4 h check by an ANAC-designated TRE; one non-commercial off-line flight and an off-line check (§2.2.4.2, §2.2.4.3).</li>
+<li><strong>Phase 3 — line training</strong> under an approved TRI. First command: three phases of at least 15 h / 8 sectors each, ideally with different instructors — <strong>45 h / 24 sectors</strong> in total (§2.2.4.4.1).</li>
+</ul>
+<h2>Release as captain</h2>
+<p>The <strong>line release check (CEL)</strong> is flown over two sectors — one as PF, one as PM — observed by a TRE. It decides the release as captain (§2.2.4.4.2). A <strong>CRM/TEM verification</strong> follows: two sectors with a first officer, observed by a TRI/TRE. It is a verification, not a check: it does not remove the qualification given at the CEL (§2.2.4.4.2.5).</p>
+<p>During line training you keep a <strong>progress booklet</strong>: flights, briefings prepared, exercises and approaches flown (OM D §2.2.5). A weak area found early is corrected early.</p>
+<p class="flip-hint">Tap a card to turn it over.</p><div class="flipcards"><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">RDFE<small>Training</small></span><span class="fc-face fc-back">The head of flight crew training: runs the screening with the college of instructors and takes part in the final decision.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">TRI<small>Type rating instructor</small></span><span class="fc-face fc-back">Conducts the flight evaluation sectors and the line training; receives and signs the 20 practical briefings.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">TRE<small>Type rating examiner</small></span><span class="fc-face fc-back">Conducts the simulator check and the line release check (CEL); designated by the ANAC for the 4 h check.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">CEL<small>Line release check</small></span><span class="fc-face fc-back">Two sectors (PF and PM) observed by a TRE. The examiner observes, takes no part in decisions and does not degrade the aircraft state.</span></span></button></div>
+  <div class="takeaways"><h2>Key takeaways</h2><ul><li>The course develops command judgement; handling is assumed.</li><li>Selection: file, screening, evaluation (6 sectors, 3 TRIs), final screening.</li><li>First command line training: 45 h / 24 sectors in three phases.</li><li>The CEL decides the release; the CRM/TEM verification follows.</li></ul></div>
+  <div class="kc"><h2>Knowledge check</h2><p class="q">How many sectors are flown at the line release check (CEL)?</p>
+    <ol><li>One, as PF</li><li>Two: one as PF and one as PM</li><li>Six with three TRIs</li><li>24 sectors</li></ol>
+    <p class="a"><b>Answer: B.</b> Two sectors, one as PF and one as PM, observed by a TRE (OM D §2.2.4.4.2).</p></div>
+</section><p class="disclaimer">Training material only. It does not replace the Aircraft Flight Manual, FCOM, QRH, MEL or the Domestic Airlines Operations Manual, which always take precedence.</p></body></html>

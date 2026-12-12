@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Lesson 03: Company Manuals, Documentation and Reports — Captain Upgrade — Command Course</title>
+<style>
+@page{size:A4;margin:18mm 16mm 20mm}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#24342b;font-size:10.5pt;line-height:1.5;margin:0}
+h1,h2,h3{color:#14231b;line-height:1.25;break-after:avoid}
+h1{font-size:21pt;margin:0 0 6pt}h2{font-size:14pt;margin:16pt 0 6pt}h3{font-size:12pt;margin:12pt 0 4pt}
+p{margin:0 0 7pt}ul,ol{margin:0 0 8pt;padding-left:16pt}li{margin:2pt 0}
+a{color:#125a2b;text-decoration:none}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f9f5;border:1px solid #dbe5df;padding:0 3pt;border-radius:3pt}
+.cover{height:257mm;display:flex;flex-direction:column;justify-content:center;break-after:page;
+  background:linear-gradient(120deg,#0c3d1e,#125a2b 55%,#2a8a50);color:#fff;padding:22mm;border-radius:4mm;margin:0}
+.cover h1{color:#fff;font-size:34pt}.cover .k{letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#bfe3cb;font-size:10pt}
+.cover p{color:#e3f1e8;font-size:13pt}.cover .logo{background:#fff;padding:5mm 7mm;border-radius:3mm;display:inline-block;margin-bottom:14mm}
+.cover .logo img{height:16mm}.cover .meta{margin-top:12mm;font-size:10.5pt;color:#d3ebdb}
+.toc{break-after:page}.toc h2{margin-top:0}.toc ol{list-style:none;padding:0}
+.toc li{display:flex;gap:8pt;padding:3pt 0;border-bottom:1px dotted #c9d8cf}.toc .n{width:22pt;font-weight:700;color:#5b6b62}
+.toc .mod{margin-top:9pt;font-weight:800;color:#125a2b;border:0;text-transform:uppercase;font-size:9pt;letter-spacing:.06em}
+.lesson{break-before:page}
+.lesson-head{background:linear-gradient(120deg,#0c3d1e,#1d7a3e);color:#fff;border-radius:3mm;padding:9pt 13pt;margin-bottom:10pt}
+.lesson-head h1{color:#fff;font-size:17pt;margin:2pt 0}.lesson-head .k{font-size:8.5pt;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#c7e8d2}
+.lesson-head .m{font-size:9pt;color:#dbefe2}
+.objectives{background:#f3f9f5;border:1px solid #dbe5df;border-radius:2mm;padding:7pt 11pt;margin:0 0 10pt}
+.objectives h2,.takeaways h2,.kc h2{font-size:9.5pt;text-transform:uppercase;letter-spacing:.06em;margin:0 0 3pt;color:#125a2b}
+.lesson-figure{margin:0 0 10pt;break-inside:avoid}.lesson-figure img{width:100%;max-height:85mm;object-fit:contain;border:1px solid #dbe5df;border-radius:2mm;background:#f3f9f5}
+figure{margin:9pt 0;break-inside:avoid}figure svg{width:100%;height:auto}figcaption{font-size:8.5pt;color:#5b6b62;margin-top:3pt}
+.diagram{border:1px solid #dbe5df;border-radius:2mm;padding:5pt}
+.table-wrap{margin:8pt 0;border:1px solid #dbe5df;border-radius:2mm;overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:9pt}th,td{text-align:left;vertical-align:top;padding:4pt 6pt;border-bottom:1px solid #dbe5df}
+th{background:#f3f9f5}tr{break-inside:avoid}td.code{font-weight:800;font-size:12pt;text-align:center;width:34pt}
+.callout{border-left:3pt solid #1d7a3e;background:#f3f9f5;padding:6pt 10pt;margin:8pt 0;border-radius:0 2mm 2mm 0;break-inside:avoid}
+.callout .label{display:block;font-size:8.5pt;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#125a2b}
+.callout.warn{border-color:#c8102e;background:#fdecef}.callout.warn .label{color:#c8102e}
+.callout.caution{border-color:#d08a00;background:#fff5e0}.callout.caution .label{color:#9a6200}
+.callout.info{border-color:#1f5f99;background:#e9f2fb}.callout.info .label{color:#1f5f99}
+.callout > :last-child{margin-bottom:0}
+.steps{list-style:none;padding:0;counter-reset:s}.steps>li{counter-increment:s;position:relative;padding-left:20pt;margin:4pt 0}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:14pt;height:14pt;border-radius:50%;background:#1d7a3e;color:#fff;font-weight:800;font-size:8pt;display:flex;align-items:center;justify-content:center}
+.dialog{border:1px solid #dbe5df;border-radius:2mm;padding:4pt 10pt;margin:8pt 0;break-inside:avoid}.dialog p{margin:4pt 0}.dialog b{color:#125a2b}
+.muted{color:#5b6b62}
+.takeaways{background:#0c3d1e;color:#e8f5ec;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}.takeaways h2{color:#fff}
+.kc{border:1.5pt dashed #b9d7c3;border-radius:2mm;padding:7pt 11pt;margin-top:10pt;break-inside:avoid}
+.kc .q{font-weight:700;margin:2pt 0 4pt}.kc ol{list-style:upper-alpha}.kc .a{font-size:9pt;margin-top:4pt;color:#125a2b}
+.disclaimer{font-size:8.5pt;color:#5b6b62;border-top:1px solid #dbe5df;padding-top:6pt;margin-top:14pt}
+.tem-sort{margin:8px 0}.tem-item{border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;margin:4px 0;break-inside:avoid}.tem-q{margin:0;font-weight:700}.tem-btns,.tem-score{display:none}.tem-why{display:block!important;margin:2px 0 0}
+.flipcards{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}
+.flipcard{display:block;border:1px solid #1d7a3e;border-radius:6px;padding:6px 8px;background:#fff;text-align:left;font:inherit;break-inside:avoid}
+.flipcard .fc-front{display:block;font-weight:700;color:#1d7a3e}.flipcard .fc-front small{font-weight:400;color:#555;margin-left:6px}
+.flipcard .fc-back{display:block;font-size:.95em}.flip-hint{display:none}
+</style></head><body>
+<section class="lesson" style="break-before:auto" id="lesson-3">
+  <div class="lesson-head"><div class="k">Module 1 · The Command Course and the Captain</div>
+    <h1>Lesson 03: Company Manuals, Documentation and Reports</h1><div class="m">Lesson 3 of 25 · about 11 min</div></div>
+  <div class="objectives"><h2>Learning objectives</h2><ul><li>Find any rule quickly in OM A, OM B, OM C, OM D, SOP, MEL and QRH.</li><li>Check the flight documents before you sign.</li><li>Make the reports that belong to the captain.</li></ul></div>
+  <figure class="lesson-figure"><img src="../media/images/lesson-03.jpg" alt="The captain&#x27;s day"><figcaption>The captain&#x27;s day</figcaption></figure>
+  
+<h2>Know where each rule is written</h2>
+<p>A captain does not need to remember every figure, but must know <strong>where each rule is written</strong> and find it fast, under pressure.</p>
+<table><thead><tr><th>Manual</th><th>Where to look</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>OM A (general)</td><td>1 organisation and captain duties, 2 supervision and documents, 4 crew composition, 5 qualification, 6 health, 7 flight time, 8 operating procedures, 9 dangerous goods, 10 security, 11 accidents and incidents, 12 rules of the air, 14 SMS</td><td>Responsibilities, preparation, fuel, alternates, minima, de-icing, oxygen, reporting — the backbone of the course.</td></tr>
+<tr><td>OM B (aircraft)</td><td>1 limitations, 4 performance, 5 flight planning, 6 weight and balance, 7 loading, 9 MEL, 10 emergency equipment and oxygen, 11 evacuation</td><td>Limits, performance data, aircraft documents.</td></tr>
+<tr><td>SOP</td><td>1 captain responsibility, chain of command, CRM, standard calls, stabilised approach; 2 normal; 3 non-normal; 4 evacuation commands</td><td>How your crew operates every day.</td></tr>
+<tr><td>OM C (routes and aerodromes)</td><td>1 minimum altitudes, 2 operating minima, 6 communication failure, 11 aerodrome categories, 12 special limitations, 13 route network</td><td>Which airports you may use, with what minima and what training.</td></tr>
+<tr><td>OM D (training)</td><td>2.1 common courses, 2.2 command course, 2.4 recurrent</td><td>What you are taught and how you are checked.</td></tr>
+<tr><td>MEL / CDL; QRH</td><td>MEL §II use, §IV procedures, §V repair intervals; QRH non-normal checklists</td><td>Dispatch decisions; immediate actions.</td></tr>
+</tbody></table>
+<h2>Four families of documents</h2>
+<p>Four families of documents: <strong>company</strong> (OM A–D, Safety and Rescue Manual, crew statutes), <strong>official</strong> (Civil Aviation Code, air regulations, AIP), <strong>aircraft</strong> (AFM, MEL, limitation data) and <strong>crew</strong> (Jeppesen charts, checklists, QRH).</p>
+<p><strong>Captain's warning:</strong> before every study session and every flight, check that the documents are current. An out-of-date page is a hidden threat.</p>
+<h2>The flight documents</h2>
+<table><thead><tr><th>Document</th><th>What the captain checks</th></tr></thead><tbody>
+<tr><td>Flight file</td><td>OFP, ATC flight plan, TAF/METAR, weight and balance, NOTAMs, take-off and landing card (OM A §2.3.1, §2.6.1, §8.1.10). You sign the OFP at release.</td></tr>
+<tr><td>Technical log (ATL / ACL / HIL)</td><td>Every defect recorded and handled per the MEL/CDL; open HIL items mentioned at the take-off briefing (OM A §8.1.9, SOP §2.3).</td></tr>
+<tr><td>Load sheet</td><td>Load correct and correctly distributed; last-minute changes within the OM A §8.1.6 tolerance (OM A §1.4.3).</td></tr>
+<tr><td>NOTOC</td><td>Dangerous goods or special loads: check before departure and keep on board.</td></tr>
+<tr><td>Customs and immigration</td><td>International flights: police, customs and immigration available at the time of use (OM A §8.1.2).</td></tr>
+</tbody></table>
+<h2>Reports</h2>
+<ul>
+<li>Post-flight reports: technical report and captain's report — report anything that affected the flight (OM A §2.3.2).</li>
+<li>Occurrence reporting through the company system (OM A sections 11 and 14). After an accident or serious incident, report to the Minister of Transport and the operator within the legal delay, and protect the flight recorders.</li>
+<li>Births and deaths on board are recorded by the captain (OM A §1.4.2).</li>
+<li>Air proximity (Airprox): report by radio at once, then confirm in writing.</li>
+<li>Lightning or bird strike: report to ATC and in the technical log; maintenance inspection before the next flight.</li>
+</ul>
+<p class="flip-hint">Tap a card to turn it over.</p><div class="flipcards"><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">HIL<small>Hold item list</small></span><span class="fc-face fc-back">The list of deferred defects in the technical log. Brief the open items at the take-off briefing.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">NOTOC<small>Notification to captain</small></span><span class="fc-face fc-back">Dangerous goods and special loads: class, UN number, quantity and hold position. Kept on board.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">LMC<small>Last-minute change</small></span><span class="fc-face fc-back">A change to passengers or hold load after the load sheet; above the OM A tolerance, a new load sheet is required.</span></span></button><button type="button" class="flipcard" aria-pressed="false"><span class="fc-inner"><span class="fc-face fc-front">OFP<small>Operational flight plan</small></span><span class="fc-face fc-back">The computerised flight plan: route, levels, fuel, times. Signed by the captain and used for fuel monitoring.</span></span></button></div>
+  <div class="takeaways"><h2>Key takeaways</h2><ul><li>OM A policy, OM B aircraft, OM C aerodromes, OM D training, SOP daily operation.</li><li>Check revision status before you study and before you fly.</li><li>Never sign a figure you have not checked.</li><li>Report: technical, captain, occurrence, Airprox.</li></ul></div>
+  <div class="kc"><h2>Knowledge check</h2><p class="q">Which manual contains the aerodrome categories A, B and C?</p>
+    <ol><li>OM A</li><li>OM B</li><li>OM C</li><li>OM D</li></ol>
+    <p class="a"><b>Answer: C.</b> OM C §11.1.</p></div>
+</section><p class="disclaimer">Training material only. It does not replace the Aircraft Flight Manual, FCOM, QRH, MEL or the Domestic Airlines Operations Manual, which always take precedence.</p></body></html>

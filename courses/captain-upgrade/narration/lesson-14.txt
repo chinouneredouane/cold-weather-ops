@@ -1,0 +1,70 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 14: PL 11 — Go-Around and Diversion
+
+Learning objectives:
+- Fly a go-around with N and N-1 engines.
+- Compute holding time and decide hold or divert.
+- Plan alternates and conduct the diversion.
+
+Go-around sequence
+
+The PF flies and calls; the PM sets flaps, checks thrust, calls the positive climb and talks to ATC.
+
+The go-around
+
+A go-around is a normal manoeuvre, flown rarely and often under surprise: brief it on every approach and fly it with the same precision every time. N-1: go-around thrust on the live engine, correct rudder and up to 5° bank towards the live engine, the engine-out missed approach routing if published, and watch the terrain — an engine-out go-around climbs slowly.
+
+Captain's warning: a late go-around (below DA or after touchdown) is the most demanding. Do not retract the gear before a positive climb is confirmed on two indications; do not change configuration in a windshear escape.
+
+Alternates (OM A §8.1.2)
+
+Destination alternate for every IFR flight, unless the flight is under 6 h, two separate runways are available at destination and the weather allows a visual approach from ETA −1 h to ETA +1 h.
+
+Two destination alternates when the forecast is below minima in that period or weather information is unavailable.
+
+Take-off alternate when the departure aerodrome cannot be used for a return.
+
+En-route alternate: where the aircraft can land if a diversion becomes necessary en route (OM C §13.1).
+
+Holding time available
+
+(fuel on board − fuel to alternate − final reserve) ÷ holding fuel flow. Example: (2,100 − 700 − 600) / 1,000 kg/h = 0.8 h = 48 minutes . Set a decision fuel.
+
+The diversion decision
+
+Safety first, then passengers and commercial factors. Compare fuel at arrival, weather and trend, technical status and landing distance, aerodrome (open, runway, approach, fire category, handling, fuel) and people (passenger needs, crew duty time).
+
+Conducting the diversion
+
+Inform ATC and obtain a clearance; set and cross-check the new FMS route.
+
+Recalculate fuel at arrival; continue fuel monitoring.
+
+Get the latest weather and runway information at the alternate.
+
+Inform the cabin crew and passengers: reason, new destination, time.
+
+Inform the CCO to arrange handling and passenger assistance.
+
+Brief the new approach; check duty time; plan the next sector.
+
+Your turn
+
+Approach not possible at destination: hold or divert?
+Holding; fog forecast to clear in 20 min; 48 min holding available; alternate weather good.
+Hold Divert
+Hold — Improvement expected within the holding time and fuel covers alternate + final reserve.
+
+Holding; weather deteriorating at destination and at the alternate.
+Hold Divert
+Divert — Divert now while the alternate is still suitable.
+
+Holding fuel has reached the decision fuel; no ATC estimate.
+Hold Divert
+Divert — Decision fuel reached: divert.
+
+Key takeaways:
+- Brief the go-around on every approach.
+- Positive climb on two indications before gear up.
+- Compute holding time; set a decision fuel.
+- Divert early; inform ATC, cabin, passengers and the CCO.

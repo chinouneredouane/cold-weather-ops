@@ -1,0 +1,40 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 23: Fitness, Flight Time Limitations and Fatigue
+
+Learning objectives:
+- Apply the fitness rules.
+- Apply the flight duty period rules and extensions of OM A section 7.
+- Manage fatigue through the SMS.
+
+Fitness (OM A §1.5.7, §7.2.1.2, section 6)
+
+Do not fly if you know you are unfit or fatigued, if you take medication that affects your abilities, or after alcohol or psychoactive substances.
+
+Blood donation, deep diving, illness and surgery have specific rules (OM A section 6).
+
+Each crew member keeps their medical certificate valid (OM A §2.2.1.1). The captain confirms that the crew is fit and qualified before the flight.
+
+Flight and duty time (executive order 10-140, OM A section 7)
+
+Duty may be extended by up to one hour if rest is increased by two hours before and after, or by four hours after.
+
+Extensions are limited to two hours in seven consecutive days and are not allowed from the sixth sector.
+
+From the third sector the duty limit is reduced by 30 minutes per sector , up to two hours.
+
+The captain decides an extension (commander's discretion) and reports it.
+
+Fatigue
+
+Fatigue is managed through the SMS (OM A §7.4). Report fatigue. Monitor the duty limit as a delay builds up: ATC delays, technical delays and diversions all consume duty time.
+
+Your turn
+
+What would you do as captain? Think, then tap the card to see the answer.
+Tired before duty You slept badly and feel unfit before an early report. Do not fly: report unfit to the CCO and file a fatigue report through the SMS. Fitness is a personal and legal duty. Delay builds up A technical delay of 90 minutes on the fourth sector of the day. Check the reduced duty limit (−30 min per sector from the third). Decide early with the CCO: extension within the rules, or crew change.
+
+Key takeaways:
+- Unfit or fatigued: do not fly.
+- Extension: up to 1 h, max 2 h in 7 days, never from the 6th sector.
+- From the 3rd sector: −30 min per sector (max 2 h).
+- Report fatigue through the SMS.

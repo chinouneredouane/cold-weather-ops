@@ -1,0 +1,82 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 7: PL 03 — Meteorology
+
+Learning objectives:
+- Build and update the meteorological file.
+- Apply the runway limits for crosswind and contamination.
+- Avoid thunderstorms, icing, turbulence and windshear.
+
+The meteorological file
+
+A complete weather file is required before departure: reports and forecasts for departure, destination and alternates, significant weather and wind/temperature charts, SIGMETs and runway condition information (OM A §8.1.4). If the departure is delayed, update it : a TAF can change, and a METAR is only valid for the time it describes.
+
+Product Content Validity
+
+METAR / SPECI Observed weather 30 or 60 min; SPECI for a significant change
+
+TAF Aerodrome forecast (BECMG, TEMPO, PROB) 9 to 30 h
+
+TREND Landing forecast added to a METAR 2 h
+
+SIGMET Thunderstorms, severe icing or turbulence, volcanic ash, dust/sand storms Up to 4 h (6 h volcanic ash)
+
+On the Algerian network: dust and sand storms (visibility can fall within minutes), early-morning fog at coastal aerodromes, high temperatures in the south that reduce performance, and summer thunderstorms over the mountains.
+
+Runway limits — Dash 8-Q400 (OM B §1.8)
+
+Limit Value
+
+Crosswind, dry or wet 32 kt
+
+Crosswind, standing water, slush, loose snow 14 kt
+
+Crosswind, compacted snow 20 kt
+
+Tailwind (steep approach) 10 kt (5 kt)
+
+Contaminated runway Max 6 cm contaminant, 15 mm water equivalent, up to 6,000 ft; reduced power take-off prohibited
+
+B737-800: 33 kt demonstrated crosswind dry, 25 kt wet with good braking, lower for medium or poor braking (OM B 737 §1.8.1.1). Always use the OM B of the aircraft you fly.
+
+Dangerous phenomena
+
+Phenomenon Conduct to maintain
+
+Thunderstorm (CB) Avoid by at least 20 NM laterally, upwind side; never fly under a CB; delay take-off or approach.
+
+Icing Anti-ice/de-ice per SOP; leave the icing layer; icing speeds.
+
+Turbulence Turbulence speed, seat belt sign early, secure the cabin, PA.
+
+Windshear Avoid. On encounter: escape manoeuvre, maximum thrust, pitch to the stick shaker, no configuration change (SOP §3.14).
+
+Jet stream, tropopause and de-icing
+
+The tropopause is at 36,090 ft in ISA, higher over the tropics. Jet streams (above 60 kt) lie just below it, with clear-air turbulence on their edges, especially on the cold side. The B737-800 often cruises near the tropopause; for the Q400 the jet matters through headwinds and turbulence.
+
+De-icing and in-flight weather
+
+Ground de-icing and anti-icing follow OM A §8.2.3: the captain is responsible for the clean aircraft at take-off, checks the holdover time and confirms the post-treatment check. OM B §4.2.3 states that the Q400 is not operated from airports where ground de-icing is needed — confirm the current policy with Flight Operations.
+
+In flight: VOLMET, ATIS, CCO, weather radar. Make special air reports for severe turbulence, severe icing, windshear and volcanic ash.
+
+Your turn
+
+Choose the captain's decision for each situation.
+Q400, runway covered with slush, crosswind 18 kt.
+Within limits — go Not acceptable
+Not acceptable — Above the 14 kt limit for slush: do not take off or land on that runway.
+
+CB 10 NM ahead on the approach path, moving towards the aerodrome.
+Within limits — go Not acceptable
+Not acceptable — Avoid by 20 NM: hold clear or delay the approach.
+
+Q400, dry runway, crosswind 25 kt.
+Within limits — go Not acceptable
+Within limits — go — Within the 32 kt dry runway limit.
+
+Key takeaways:
+- Update the weather file when the departure is delayed.
+- Know the OM B crosswind and contamination limits.
+- Avoid CBs by 20 NM; never fly under one.
+- Windshear: escape manoeuvre, no configuration change.

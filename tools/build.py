@@ -39,9 +39,10 @@ from courses.perf_q400 import COURSE as PERF_Q400  # noqa: E402
 from courses.perf_q200 import COURSE as PERF_Q200  # noqa: E402
 from courses.grf import COURSE as GRF  # noqa: E402
 from courses.crm_tem import COURSE as CRM_TEM  # noqa: E402
+from courses.captain_upgrade import COURSE as CAPTAIN_UPGRADE  # noqa: E402
 from handbook import build_print  # noqa: E402
 
-COURSES = [COLD_WEATHER, UPSET_RECOVERY, RVSM, CFIT, HOT_WEATHER, CPDLC, WINDSHEAR, PBN, REGULATIONS, MEL, WIND_LIMITS, APPROACH_MINIMA, GROUND_EQUIPMENT, LVO, ALGERIAN_REGS, PERF_B737, PERF_Q400, PERF_Q200, GRF, CRM_TEM]
+COURSES = [COLD_WEATHER, UPSET_RECOVERY, CAPTAIN_UPGRADE, RVSM, CFIT, HOT_WEATHER, CPDLC, WINDSHEAR, PBN, REGULATIONS, MEL, WIND_LIMITS, APPROACH_MINIMA, GROUND_EQUIPMENT, LVO, ALGERIAN_REGS, PERF_B737, PERF_Q400, PERF_Q200, GRF, CRM_TEM]
 
 # Courses shown on the portal as "in preparation" (no pages yet).
 UPCOMING = []
@@ -81,12 +82,7 @@ REFRESHER = {
 }
 
 # Courses built outside this generator and copied into courses/<folder>/ as they are.
-EXTERNAL = [
-    dict(title="Command Upgrade", href="courses/command-upgrade/index.html", cover="slate", icon="people",
-         tagline="The 20 practical briefings (PL 01 to PL 20) of the command upgrade course: operations, flight preparation, "
-                 "in-flight management, abnormal operations and severe emergencies.",
-         meta="20 briefings · knowledge check after each · certificate"),
-]
+EXTERNAL = []  # the former stand-alone Command Upgrade briefing workbook is linked from the Captain Upgrade course (lesson 25)
 
 ACADEMY = "Training"
 ARABIC = "الخطوط الجوية الداخلية"

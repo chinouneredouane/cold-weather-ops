@@ -1,0 +1,62 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 15: PL 12 — Engine Failure
+
+Learning objectives:
+- Decide correctly before and after V1.
+- Fly the engine-out take-off path and treat the failure.
+- Analyse an in-flight engine failure and prepare the N-1 approach.
+
+Golden rules
+
+Fly the aircraft first: attitude, rudder, speed.
+
+No action below 400 ft except gear up (unless the SOP specifies otherwise).
+
+Identify the failed engine on two indications before any action on a lever or switch.
+
+One failure, one procedure, one pilot flying.
+
+Engine failure on take-off
+
+Below 80 kt (Q400): reject for any master caution or warning, loss of directional control, runway incursion or any reason affecting safety. 80 kt to V1: reject only for fire or fire warning, engine failure, predictive windshear warning, or an aircraft unsafe or unable to fly. At or above V1: continue.
+
+B737-800 (SOP §2.4.2): from 80 kt to V1, major malfunctions only — engine failure or fire, fire warning, windshear warning, runway incursion, any event affecting safety. Brief the criteria for the aircraft you fly.
+
+The captain calls "ABORT". The left-seat pilot takes control at about 50 kt if the PF is in the right seat.
+
+After V1
+
+Rotate at VR to the engine-out attitude, keep the heading with rudder, gear up with positive climb, fly V2 (V2 + 10 maximum) and the engine-out routing to the acceleration altitude; accelerate, retract flaps, MCP, then the QRH (engine failure, fire or severe damage). MAYDAY or PAN, intentions, NITS briefing to the cabin.
+
+Engine failure in flight
+
+Control the path: MCP, speed; above the OEI ceiling start a driftdown; inform ATC.
+
+Checklist: identify, memory items, QRH; relight only if the QRH allows and there is no damage.
+
+Analyse: status, weather, terrain and MSA, OEI ceiling, fuel, distance to suitable aerodromes; decide to continue or divert.
+
+N-1 approach and landing
+
+Modify the arrival briefing: approach speed, landing flap per QRH, rudder trim, power changes, N-1 go-around technique; check landing distance OEI and the go-around gradient. Anticipate a second problem: fuel imbalance, hydraulic or electrical loss.
+
+Your turn
+
+Rejected take-off: abort or continue?
+Q400, 65 kt: master caution for a minor system.
+ABORT Continue
+ABORT — Below 80 kt: reject for any master caution or warning.
+
+Q400, 110 kt (V1 120 kt): master caution, non-critical item.
+ABORT Continue
+Continue — Between 80 kt and V1 reject only for fire, engine failure, predictive windshear or aircraft unsafe.
+
+Q400, 115 kt (V1 120 kt): engine failure.
+ABORT Continue
+ABORT — Engine failure before V1: reject.
+
+Key takeaways:
+- Before V1 stop; after V1 go.
+- Identify on two indications.
+- V2 and the engine-out routing; nothing below 400 ft except gear.
+- Brief the N-1 approach and go-around.

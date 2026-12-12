@@ -1,0 +1,76 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 18: PL 13 — Rejected Take-Off and Evacuation
+
+Learning objectives:
+- Execute the rejected take-off and the post-stop assessment.
+- Decide whether to evacuate.
+- Order and lead an evacuation.
+
+V1 and the causes of a rejected take-off
+
+V1 is the speed by which the decision to stop must have been taken and the first stopping action applied. Stopping after V1 is likely to overrun the runway.
+
+Cause Typical decision
+
+Engine failure Below V1 stop; at or above V1 continue
+
+Fire or fire warning Below V1 stop
+
+Predictive windshear warning Below V1 stop
+
+Tyre burst Low speed stop; high speed usually continue unless severe vibration or loss of control
+
+Runway incursion Stop if a collision risk exists
+
+Executing the rejected take-off
+
+The captain calls "ABORT" .
+
+Power levers idle, maximum braking (or autobrake RTO), reverse as required; keep the centre line.
+
+PM monitors deceleration, calls speeds, informs ATC.
+
+Assess: fire? damage? hot brakes? evacuation needed?
+
+PA "Attention crew at stations" to hold the cabin; then ATC, cabin crew, passengers.
+
+RTO/QRH checklist; brake cooling; maintenance.
+
+When to evacuate
+
+Evacuate when staying on board is more dangerous than leaving: uncontrolled fire, smoke in the cabin, major structural damage or fuel leak with fire risk, after a forced landing or ditching. A precautionary disembarkation by stairs is preferred when time allows — evacuations cause injuries. Hot brakes only: keep passengers on board and call the fire services.
+
+How to evacuate (SOP chapter 4, OM B section 11)
+
+Parking brake; engines shut down; fire handles as required; inform ATC and fire services.
+
+Evacuation checklist.
+
+"EVACUATE, EVACUATE, EVACUATE" on the PA, with the side to use if one side is unsafe.
+
+Cabin crew open usable exits and direct passengers away from the aircraft.
+
+Flight crew take the required equipment, check the cabin if possible, leave last and account for everyone.
+
+The captain's authority is absolute during an evacuation: orders short, loud and unambiguous. Leave the bags; keep passengers away from engines and fire.
+
+Your turn
+
+Choose the captain's decision for each situation.
+After an RTO the left engine fire warning persists after both agents.
+Evacuate Remain on board
+Evacuate — Uncontrolled fire: evacuate, using the right side.
+
+After a high-speed RTO the brakes are hot; no fire.
+Evacuate Remain on board
+Remain on board — Keep passengers on board, call the fire services, wait.
+
+After an RTO, smoke is reported in the cabin.
+Evacuate Remain on board
+Evacuate — Smoke in the cabin: evacuate.
+
+Key takeaways:
+- V1 is the last moment to start stopping.
+- The captain calls ABORT and EVACUATE.
+- After the stop: hold the cabin, assess, decide.
+- Evacuate when staying is more dangerous than leaving.

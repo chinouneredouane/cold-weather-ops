@@ -1,0 +1,66 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 12: PL 05 — Navigation
+
+Learning objectives:
+- Use navaids and know their errors.
+- Apply altimetry rules and cold temperature corrections.
+- Calculate ETP and PNR; manage RVSM and TCAS.
+
+Navigation systems
+
+System Main errors
+
+VOR Site and propagation errors, scalloping, cone of confusion overhead
+
+DME Slant range error close to the station
+
+ADF/NDB Night effect, thunderstorms, coastal and mountain effect
+
+ILS False glide slopes above the true path; protect the critical areas
+
+IRS Drift with time (up to about 2 NM/h); needs correct alignment
+
+GPS Geometry, jamming and spoofing; RAIM required for integrity
+
+Captain's warning: GPS jamming and spoofing are reported in the region. Cross-check GPS against conventional navaids and know how to revert to conventional navigation.
+
+Navigation approvals (OM B §1.2): Q400 — RNAV 5, RNP 5, RNAV 1; B737-800 — RVSM, RNAV 5, RNAV 1, RNP 5, RNP 1, RNP APCH (LNAV/VNAV).
+
+Altimetry
+
+QNH below the transition altitude; standard 1013.25 hPa above the transition level.
+
+Cold temperature: the true altitude is lower than indicated. Apply the cold temperature correction to minimum altitudes and DA/MDA.
+
+"High to low, look out below." Altimeter checks on the ground and before RVSM (±200 ft between primaries).
+
+ETP and PNR
+
+The ETP is the point from which the time to continue equals the time to return, calculated with the ground speeds of the scenario (all engines, engine failure, depressurisation). The PNR is the furthest point from which the aircraft can return with the required reserves. Use them on long desert sectors where alternates are far apart.
+
+RVSM and TCAS
+
+RVSM (FL290–FL410) needs two independent altimeters, altitude alerting, automatic altitude control and an altitude-reporting transponder. The B737-800 is RVSM approved; the Q400 flies below RVSM levels. Loss of a required system: "unable RVSM due equipment".
+
+TCAS: on a TA, look and prepare; on an RA, follow it promptly and smoothly, inform ATC "TCAS RA", return to the clearance when clear of conflict (SOP §3.12). Never manoeuvre against an RA , even against an ATC instruction.
+
+Your turn
+
+Choose the captain's decision for each situation.
+TCAS RA "CLIMB" while ATC instructs you to descend.
+Follow the RA Revert to conventional nav Correct altitudes
+Follow the RA — Follow the RA, inform ATC.
+
+GPS position jumps 5 NM; VOR/DME disagrees.
+Follow the RA Revert to conventional nav Correct altitudes
+Revert to conventional nav — Suspect spoofing: revert to conventional navigation and inform ATC.
+
+Airfield temperature −15 °C, minimum altitudes published for ISA.
+Follow the RA Revert to conventional nav Correct altitudes
+Correct altitudes — Apply the cold temperature correction to minimum altitudes and DA/MDA.
+
+Key takeaways:
+- Cross-check GPS; expect jamming.
+- Cold temperature: correct the minimum altitudes.
+- ETP and PNR on long desert sectors.
+- Always follow a TCAS RA.

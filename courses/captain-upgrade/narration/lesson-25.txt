@@ -1,0 +1,95 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 25: The Line Release Check, the 20 Briefings and Your Study Plan
+
+Learning objectives:
+- Describe the areas assessed at the line release check and the tolerances.
+- Organise the 20 practical briefings PL 01–PL 20.
+- Build a personal study plan.
+
+The 20 practical briefings
+
+During line training you prepare practical briefings and present them to your supervising TRI, who completes and signs them (OM D §2.2.4.4.1, §2.3.6). Each has a knowledge check of ten questions — target 8/10 — and is recorded in the progress booklet.
+
+Phase Briefings
+
+1. Operational framework and regulations PL 01, PL 08
+
+2. Flight preparation, weather and performance PL 02, PL 03, PL 04, PL 06, PL 07, PL 09
+
+3. In-flight management and navigation PL 05, PL 10, PL 11
+
+4. Systems failures and abnormal operations PL 12, PL 15, PL 16, PL 17
+
+5. Severe emergencies, security and rescue PL 13, PL 14, PL 18, PL 19, PL 20
+
+The syllabus references ICAO Annex 6 Part I chapter 9 and EASA ORO.FC.205, with laws 98-06 and 19-04, executive decree 06-08, executive order 10-140 and executive decree 20-343. Fleet-specific values always come from OM B, the SOP and the QRH.
+
+Areas assessed at the line release check (OM D §2.2.4.4.2.2)
+
+Operational flight preparation and flight deck preparation
+
+Use of checklists and technical announcements
+
+Crew coordination and conduct of the flight
+
+Flight path control and accuracy; quality of manual flying
+
+Respect of task sharing, procedures and instructions
+
+Radio communications, especially in English
+
+Knowledge of the operations manual and documentation
+
+Adaptation to the captain's role; relations with ground staff and handling; treatment of passengers
+
+The examiner observes, takes no part in decisions and does not degrade the aircraft state; at the end, an oral debrief and a check report stating clearly whether you are fit for release as captain (OM D §2.2.4.4.2.3).
+
+Parameter Tolerance With simulated engine failure
+
+Height ±100 ft ±100 ft
+Heading ±5° ±10°
+Speed ±5 kt ±10 kt
+
+Study plan
+
+Topic Source Briefing
+
+Captain duties and authority; fitness, duty time OM A §1.4, §1.5, sections 6, 7; SOP §1.11–1.14 PL 01
+
+Fuel, alternates, diversions OM A §8.1.5, §8.1.2, §8.3.7; OM C §13; SOP §1.20 PL 02, PL 11
+
+Weather, NOTAMs OM A §8.1.4, §8.3.8; OM B section 5 PL 03
+
+Minima, aerodrome categories OM A §8.1.3; OM C sections 2, 11, 12 PL 04
+
+Navigation and altimetry OM A §8.3.2, §8.3.3; OM C sections 3, 10 PL 05
+
+Mass and balance, loading OM A §8.1.6, §8.1.10; OM B sections 6, 7 PL 06
+
+Systems, aerodynamics, performance OM B sections 1, 4, 12; FCOM PL 07, PL 09
+
+Study plan (continued)
+
+Topic Source Briefing
+
+Air traffic regulations OM A section 12; OM C §6.1 PL 08
+
+Procedures, CRM/TEM SOP chapters 1–3; OM D §1.5 PL 10
+
+Engine failure, RTO, evacuation, fire, gear, flaps SOP chapters 3, 4; QRH PL 12–PL 16
+
+Pressurisation, oxygen, equipment, ditching OM B section 10; OM A §8.8; SOP §3.8 PL 17–PL 19
+
+Dangerous goods, security, special flights OM A sections 9, 10 PL 20
+
+Conclusion
+
+Command is a change of role. You will be judged on judgement, knowledge, leadership and consistency — not on flying skill alone. Know your manuals, plan early, communicate, ask when in doubt and keep your standards high every day. Passing the course does not guarantee promotion: you must maintain a high standard on the line and in every check.
+
+Practise the ten-question knowledge check of each briefing in the PL 01–PL 20 briefing workbook before you present it to your TRI.
+
+Key takeaways:
+- 20 briefings in five phases, each signed by the TRI; target 8/10.
+- CEL tolerances: ±100 ft, ±5° (±10° OEI), ±5 kt (±10 kt OEI).
+- The examiner observes and does not intervene.
+- Judgement, knowledge, leadership, consistency.

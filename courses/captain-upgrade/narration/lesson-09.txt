@@ -1,0 +1,63 @@
+Domestic Airlines — Captain Upgrade — Command Course
+Lesson 9: PL 06 — Mass and Balance
+
+Learning objectives:
+- Define the mass limits and the regulated take-off mass.
+- Calculate the offered load.
+- Check a load sheet and manage last-minute changes and the CG.
+
+Mass definitions
+
+Term Definition
+
+DOM Basic empty mass + crew, crew baggage, catering, removable service equipment, potable water.
+
+ZFM DOM + traffic load. Limited by MZFM (wing bending).
+
+TOM ZFM + take-off fuel. Limited by structural MTOM and by performance.
+
+LM TOM − trip fuel. Limited by MLM and landing performance.
+
+The regulated take-off mass is the lowest of: structural MTOM, performance-limited TOM, MZFM + take-off fuel, MLM + trip fuel.
+
+Offered load (illustrative values)
+
+Item kg
+
+Structural MTOM 29 257
+Performance-limited TOM (hot day) 27 800
+
+MLM + trip fuel (21 319 + 1 400) 22 719
+MZFM + take-off fuel (25 855 + 2 600) 28 455
+
+Regulated TOM (lowest) 22 719
+
+− DOM − take-off fuel (17 600 + 2 600) 20 200
+Offered traffic load 2 519
+
+Passengers, baggage and freight
+
+Passengers by category (adult, child, infant), standard masses from OM A or actual masses when standard values are not appropriate (sports teams, special groups).
+
+Holds classified by fire protection, each with a maximum mass and floor loading.
+
+Freight classified and secured by nets and lashing so it cannot move in turbulence or on landing.
+
+The load sheet and last-minute changes
+
+Check identity, load, fuel, limits and CG — then sign. Last-minute changes are limited by OM A §8.1.6: a change above the tolerance in passengers or hold load requires a new load sheet . Never take off on figures you have not checked (OM A §1.4.3).
+
+Centre of gravity
+
+The CG is expressed in % MAC; load sheets use an index (scaled moment). Forward CG: more stable, higher stall speed, more tail down-force, higher fuel burn, heavier rotation. Aft CG: less stable, lower fuel burn, reduced elevator authority and risk of tail tipping on the ground — on the Q400 watch the boarding sequence. Fuel burn and moving passengers or cargo change the CG in flight.
+
+Your turn
+
+What would you do as captain? Think, then tap the card to see the answer.
+Late passengers Six passengers arrive after the load sheet is printed; the change is above the LMC tolerance. A new load sheet is required (OM A §8.1.6). Do not take off on figures you have not checked. Sports team A rugby team of 25 players boards. Standard masses may not be appropriate: use actual masses or the OM A values for special groups.
+
+Key takeaways:
+- Regulated TOM = lowest of the structural and performance limits.
+- Offered load = regulated TOM − DOM − take-off fuel.
+- Check identity, load, fuel, limits, CG — then sign.
+- LMC above tolerance = new load sheet.
