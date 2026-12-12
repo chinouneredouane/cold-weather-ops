@@ -3,7 +3,7 @@ SCORM 1.2 PACKAGES FOR THE COMPANY LMS — INSTRUCTIONS FOR IT
 ==============================================================
 
 CONTENTS OF THIS ZIP
-  20 course packages (SCORM 1.2), one .zip per course — do NOT unzip them:
+  21 course packages (SCORM 1.2), one .zip per course — do NOT unzip them:
 
    1. Cold Weather Operations                    30 lessons   pass mark 80%    57.9 MB   cold-weather-operations-scorm12.zip
    2. Upset Prevention and Recovery              28 lessons   pass mark 80%    60.4 MB   upset-prevention-recovery-scorm12.zip
@@ -25,6 +25,7 @@ CONTENTS OF THIS ZIP
   18. Dash 8-Q200 Performance                   11 lessons   pass mark 80%    24.0 MB   q200-performance-scorm12.zip  (Q200 crews)
   19. Global Reporting Format (GRF)            10 lessons   pass mark 80%    29.5 MB   grf-scorm12.zip  (all fleets)
   20. CRM / TEM — Initial and Recurrent        13 lessons   pass mark 80%    19.9 MB   crm-tem-scorm12.zip  (all fleets, interactive TEM exercises)
+  21. Captain Upgrade — Command Course         25 lessons   pass mark 80%    51.4 MB   captain-upgrade-scorm12.zip  (first officers selected for command, all fleets)
 
 HOW TO IMPORT (each package)
   1. In the LMS, create a course or activity of type "SCORM package".
